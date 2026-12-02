@@ -1148,15 +1148,15 @@
       "month": 11,
       "income": 0,
       "fixed": 0,
-      "variable": 380810,
-      "expense": 380810,
+      "variable": 380704,
+      "expense": 380704,
       "reported": {
         "income": 0,
         "fixed": 0,
         "variable": 380704,
         "expense": 380704
       },
-      "note": "Confirmado por el usuario: regalo Gustavo $959.00 y báscula $161.06. Los conceptos suman $3,808.10; el total escrito es $3,807.04 (diferencia de $1.06).",
+      "note": "Importes confirmados por el titular mediante su cálculo adjunto: croquetas $1,897.50, regalo Sofía $790.48, regalo Gustavo $959.00 y báscula $160.06. Suman $3,807.04 y coinciden con el subtotal variable y el total diario escritos.",
       "uncertain": false,
       "source": "assets/sources/2026-11-07.jpg"
     },
@@ -5134,7 +5134,7 @@
       "month": 11,
       "kind": "variable",
       "description": "Croquetas",
-      "amount": 189756,
+      "amount": 189750,
       "category": "Mascotas",
       "uncertain": false,
       "source": "assets/sources/2026-11-07.jpg"
@@ -5167,7 +5167,7 @@
       "month": 11,
       "kind": "variable",
       "description": "Báscula",
-      "amount": 16106,
+      "amount": 16006,
       "category": "Cuidado personal",
       "uncertain": false,
       "source": "assets/sources/2026-11-07.jpg"

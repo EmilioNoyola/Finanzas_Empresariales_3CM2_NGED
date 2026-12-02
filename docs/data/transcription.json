@@ -2291,7 +2291,7 @@
       [
         [
           "Croquetas",
-          1897.56
+          1897.5
         ],
         [
           "Regalo Sofía",
@@ -2299,11 +2299,11 @@
         ],
         [
           "Regalo Gustavo",
-          959
+          959.0
         ],
         [
           "Báscula",
-          161.06
+          160.06
         ]
       ],
       [
@@ -2312,7 +2312,7 @@
         3807.04,
         3807.04
       ],
-      "Confirmado por el usuario: regalo Gustavo $959.00 y báscula $161.06. Los conceptos suman $3,808.10; el total escrito es $3,807.04 (diferencia de $1.06)."
+      "Importes confirmados por el titular mediante su cálculo adjunto: croquetas $1,897.50, regalo Sofía $790.48, regalo Gustavo $959.00 y báscula $160.06. Suman $3,807.04 y coinciden con el subtotal variable y el total diario escritos."
     ],
     [
       8,

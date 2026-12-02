@@ -18,14 +18,14 @@ Dashboard de los registros personales de Emilio Damián Noyola Gómez para Finan
 
 Se conserva la clasificación fijo/variable de las hojas. Las categorías temáticas son interpretaciones de las descripciones; los conceptos insuficientes se identifican como tales. Los totales del dashboard se calculan desde los conceptos. No se dispone de saldo inicial, por lo que el resultado no equivale a saldo bancario ni a utilidad empresarial.
 
-Correcciones confirmadas por el titular: camión del 5 de noviembre $24.00; regalo Gustavo del 7 de noviembre $959.00; báscula del mismo día $161.06; Mercado Pago del 13 de noviembre $1.61. La conciliación explica las diferencias de septiembre, octubre y noviembre sin alterar los resúmenes originales.
+Importes confirmados por el titular: camión del 5 de noviembre $24.00; el 7 de noviembre, croquetas $1,897.50, regalo Sofía $790.48, regalo Gustavo $959.00 y báscula $160.06; Mercado Pago del 13 de noviembre $1.61. Los cuatro gastos del 7 de noviembre suman $3,807.04 y coinciden con el total escrito. La conciliación explica las diferencias de septiembre y octubre, y la coincidencia del resumen de noviembre con el detalle, sin alterar los resúmenes originales.
 
 | Mes | Ingresos | Gastos | Resultado |
 | --- | ---: | ---: | ---: |
 | Septiembre | $11,399.67 | $8,788.54 | $2,611.13 |
 | Octubre | $11,732.53 | $12,755.96 | -$1,023.43 |
-| Noviembre | $12,168.67 | $11,346.10 | $822.57 |
-| Total | $35,300.87 | $32,890.60 | $2,410.27 |
+| Noviembre | $12,168.67 | $11,345.04 | $823.63 |
+| Total | $35,300.87 | $32,889.54 | $2,411.33 |
 
 ## Desarrollo y publicación
 
