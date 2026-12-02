@@ -1,0 +1,7223 @@
+{
+  "owner": "Emilio Damián Noyola Gómez",
+  "year": 2026,
+  "currency": "MXN",
+  "period": "Septiembre — noviembre 2026",
+  "days": [
+    {
+      "date": "2026-09-01",
+      "month": 9,
+      "income": 22201,
+      "fixed": 2200,
+      "variable": 36600,
+      "expense": 38800,
+      "reported": {
+        "income": 22201,
+        "fixed": 2200,
+        "variable": 36600,
+        "expense": 38800
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "date": "2026-09-02",
+      "month": 9,
+      "income": 10038,
+      "fixed": 2400,
+      "variable": 3100,
+      "expense": 5500,
+      "reported": {
+        "income": 10038,
+        "fixed": 2400,
+        "variable": 3100,
+        "expense": 5500
+      },
+      "note": "El gasto fijo anota $22 + $2.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "date": "2026-09-03",
+      "month": 9,
+      "income": 5524,
+      "fixed": 2400,
+      "variable": 2800,
+      "expense": 5200,
+      "reported": {
+        "income": 5524,
+        "fixed": 2400,
+        "variable": 2800,
+        "expense": 5200
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "date": "2026-09-04",
+      "month": 9,
+      "income": 525,
+      "fixed": 2400,
+      "variable": 17500,
+      "expense": 19900,
+      "reported": {
+        "income": 525,
+        "fixed": 2400,
+        "variable": 17500,
+        "expense": 19900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "date": "2026-09-05",
+      "month": 9,
+      "income": 2000,
+      "fixed": 3300,
+      "variable": 7000,
+      "expense": 10300,
+      "reported": {
+        "income": 2000,
+        "fixed": 3300,
+        "variable": 7000,
+        "expense": 10300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "date": "2026-09-06",
+      "month": 9,
+      "income": 1109,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 1109,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-06.jpg"
+    },
+    {
+      "date": "2026-09-07",
+      "month": 9,
+      "income": 21284,
+      "fixed": 8900,
+      "variable": 73500,
+      "expense": 82400,
+      "reported": {
+        "income": 21284,
+        "fixed": 8900,
+        "variable": 73500,
+        "expense": 82400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "date": "2026-09-08",
+      "month": 9,
+      "income": 1228,
+      "fixed": 2400,
+      "variable": 20000,
+      "expense": 22400,
+      "reported": {
+        "income": 1228,
+        "fixed": 2400,
+        "variable": 20000,
+        "expense": 22400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "date": "2026-09-09",
+      "month": 9,
+      "income": 28,
+      "fixed": 2400,
+      "variable": 10400,
+      "expense": 12800,
+      "reported": {
+        "income": 28,
+        "fixed": 2400,
+        "variable": 10400,
+        "expense": 12800
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-09.jpg"
+    },
+    {
+      "date": "2026-09-10",
+      "month": 9,
+      "income": 1227,
+      "fixed": 3600,
+      "variable": 57000,
+      "expense": 60600,
+      "reported": {
+        "income": 1227,
+        "fixed": 3600,
+        "variable": 57000,
+        "expense": 60600
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "date": "2026-09-11",
+      "month": 9,
+      "income": 11215,
+      "fixed": 2400,
+      "variable": 15900,
+      "expense": 18300,
+      "reported": {
+        "income": 11215,
+        "fixed": 2400,
+        "variable": 15900,
+        "expense": 18300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "date": "2026-09-12",
+      "month": 9,
+      "income": 1200,
+      "fixed": 2900,
+      "variable": 0,
+      "expense": 2900,
+      "reported": {
+        "income": 1200,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 2900
+      },
+      "note": "El subtotal fijo dice $0; sus dos conceptos suman $29 y coinciden con el total del día.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-12.jpg"
+    },
+    {
+      "date": "2026-09-13",
+      "month": 9,
+      "income": 1200,
+      "fixed": 2900,
+      "variable": 15900,
+      "expense": 18800,
+      "reported": {
+        "income": 1200,
+        "fixed": 2900,
+        "variable": 15900,
+        "expense": 18800
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "date": "2026-09-14",
+      "month": 9,
+      "income": 510334,
+      "fixed": 2300,
+      "variable": 127617,
+      "expense": 129917,
+      "reported": {
+        "income": 510334,
+        "fixed": 2300,
+        "variable": 127617,
+        "expense": 129917
+      },
+      "note": "El importe corregido de Materiales 2 se lee como $217.99; coincide con el subtotal de $1,276.17.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "date": "2026-09-15",
+      "month": 9,
+      "income": 13,
+      "fixed": 9900,
+      "variable": 9300,
+      "expense": 19200,
+      "reported": {
+        "income": 13,
+        "fixed": 9900,
+        "variable": 9300,
+        "expense": 9300
+      },
+      "note": "El total de gastos escrito omite los $99 de YouTube Premium.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-15.jpg"
+    },
+    {
+      "date": "2026-09-16",
+      "month": 9,
+      "income": 0,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-16.jpg"
+    },
+    {
+      "date": "2026-09-17",
+      "month": 9,
+      "income": 1327,
+      "fixed": 3900,
+      "variable": 53300,
+      "expense": 57200,
+      "reported": {
+        "income": 1327,
+        "fixed": 3900,
+        "variable": 53300,
+        "expense": 57200
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "date": "2026-09-18",
+      "month": 9,
+      "income": 618,
+      "fixed": 2900,
+      "variable": 28100,
+      "expense": 31000,
+      "reported": {
+        "income": 618,
+        "fixed": 2900,
+        "variable": 28100,
+        "expense": 31000
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "date": "2026-09-19",
+      "month": 9,
+      "income": 1500,
+      "fixed": 12802,
+      "variable": 48100,
+      "expense": 60902,
+      "reported": {
+        "income": 1500,
+        "fixed": 12802,
+        "variable": 48100,
+        "expense": 60902
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "date": "2026-09-20",
+      "month": 9,
+      "income": 0,
+      "fixed": 0,
+      "variable": 33545,
+      "expense": 33545,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 33545,
+        "expense": 33545
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-20.jpg"
+    },
+    {
+      "date": "2026-09-21",
+      "month": 9,
+      "income": 31225,
+      "fixed": 12800,
+      "variable": 27700,
+      "expense": 40500,
+      "reported": {
+        "income": 31225,
+        "fixed": 12800,
+        "variable": 27700,
+        "expense": 40500
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "date": "2026-09-22",
+      "month": 9,
+      "income": 1513,
+      "fixed": 3400,
+      "variable": 0,
+      "expense": 3400,
+      "reported": {
+        "income": 1513,
+        "fixed": 3400,
+        "variable": 0,
+        "expense": 3400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "date": "2026-09-23",
+      "month": 9,
+      "income": 1217,
+      "fixed": 72300,
+      "variable": 0,
+      "expense": 72300,
+      "reported": {
+        "income": 1217,
+        "fixed": 72300,
+        "variable": 0,
+        "expense": 72300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "date": "2026-09-24",
+      "month": 9,
+      "income": 1216,
+      "fixed": 1200,
+      "variable": 10003,
+      "expense": 11203,
+      "reported": {
+        "income": 1216,
+        "fixed": 1200,
+        "variable": 10003,
+        "expense": 11203
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "date": "2026-09-25",
+      "month": 9,
+      "income": 0,
+      "fixed": 1200,
+      "variable": 22555,
+      "expense": 23755,
+      "reported": {
+        "income": 0,
+        "fixed": 1200,
+        "variable": 22555,
+        "expense": 23755
+      },
+      "note": "El pasaje de metro de $15 está tachado y no se suma.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "date": "2026-09-26",
+      "month": 9,
+      "income": 0,
+      "fixed": 0,
+      "variable": 14665,
+      "expense": 14665,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 14665
+      },
+      "note": "El subtotal variable dice $0, pero los conceptos y el total diario suman $146.65.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-26.jpg"
+    },
+    {
+      "date": "2026-09-27",
+      "month": 9,
+      "income": 30000,
+      "fixed": 0,
+      "variable": 5900,
+      "expense": 5900,
+      "reported": {
+        "income": 30000,
+        "fixed": 0,
+        "variable": 5900,
+        "expense": 5900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-27.jpg"
+    },
+    {
+      "date": "2026-09-28",
+      "month": 9,
+      "income": 1200,
+      "fixed": 4600,
+      "variable": 50700,
+      "expense": 55300,
+      "reported": {
+        "income": 1200,
+        "fixed": 4600,
+        "variable": 50700,
+        "expense": 55300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "date": "2026-09-29",
+      "month": 9,
+      "income": 713,
+      "fixed": 2967,
+      "variable": 12500,
+      "expense": 15467,
+      "reported": {
+        "income": 713,
+        "fixed": 2967,
+        "variable": 12500,
+        "expense": 15467
+      },
+      "note": "El subtotal variable muestra $130.67 − $5.67. Se conserva el ajuste explícito.",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "date": "2026-09-30",
+      "month": 9,
+      "income": 480312,
+      "fixed": 2700,
+      "variable": 4000,
+      "expense": 6700,
+      "reported": {
+        "income": 480312,
+        "fixed": 2700,
+        "variable": 4000,
+        "expense": 6700
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "date": "2026-10-01",
+      "month": 10,
+      "income": 2410,
+      "fixed": 2900,
+      "variable": 9900,
+      "expense": 12800,
+      "reported": {
+        "income": 2410,
+        "fixed": 2900,
+        "variable": 9900,
+        "expense": 12800
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "date": "2026-10-02",
+      "month": 10,
+      "income": 36,
+      "fixed": 0,
+      "variable": 47288,
+      "expense": 47288,
+      "reported": {
+        "income": 36,
+        "fixed": 0,
+        "variable": 47288,
+        "expense": 47288
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-02.jpg"
+    },
+    {
+      "date": "2026-10-03",
+      "month": 10,
+      "income": 1200,
+      "fixed": 2200,
+      "variable": 28468,
+      "expense": 30668,
+      "reported": {
+        "income": 1200,
+        "fixed": 2200,
+        "variable": 28468,
+        "expense": 30668
+      },
+      "note": "Se suman los $42.47 de Uber añadidos al margen y al total.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "date": "2026-10-04",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 17992,
+      "expense": 17992,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 17992,
+        "expense": 17992
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-04.jpg"
+    },
+    {
+      "date": "2026-10-05",
+      "month": 10,
+      "income": 31379,
+      "fixed": 3400,
+      "variable": 2500,
+      "expense": 5900,
+      "reported": {
+        "income": 31379,
+        "fixed": 3400,
+        "variable": 2500,
+        "expense": 5900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "date": "2026-10-06",
+      "month": 10,
+      "income": 2403,
+      "fixed": 3900,
+      "variable": 21500,
+      "expense": 25400,
+      "reported": {
+        "income": 2403,
+        "fixed": 3900,
+        "variable": 21500,
+        "expense": 25400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "date": "2026-10-07",
+      "month": 10,
+      "income": 1213,
+      "fixed": 3400,
+      "variable": 7500,
+      "expense": 10900,
+      "reported": {
+        "income": 1213,
+        "fixed": 3400,
+        "variable": 7500,
+        "expense": 10900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "date": "2026-10-08",
+      "month": 10,
+      "income": 1207,
+      "fixed": 2100,
+      "variable": 0,
+      "expense": 2100,
+      "reported": {
+        "income": 1207,
+        "fixed": 2100,
+        "variable": 0,
+        "expense": 2100
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "date": "2026-10-09",
+      "month": 10,
+      "income": 1205,
+      "fixed": 3400,
+      "variable": 35600,
+      "expense": 39000,
+      "reported": {
+        "income": 1205,
+        "fixed": 3400,
+        "variable": 35600,
+        "expense": 39000
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "date": "2026-10-10",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 19435,
+      "expense": 19435,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 19435,
+        "expense": 19435
+      },
+      "note": "La pizza de $59 está tachada. La fecha aparece corregida; se asigna al sábado 10 por la secuencia.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-10.jpg"
+    },
+    {
+      "date": "2026-10-11",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-11.jpg"
+    },
+    {
+      "date": "2026-10-12",
+      "month": 10,
+      "income": 32015,
+      "fixed": 7400,
+      "variable": 0,
+      "expense": 7400,
+      "reported": {
+        "income": 32015,
+        "fixed": 7400,
+        "variable": 0,
+        "expense": 7400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "date": "2026-10-13",
+      "month": 10,
+      "income": 1507,
+      "fixed": 2400,
+      "variable": 75710,
+      "expense": 78110,
+      "reported": {
+        "income": 1507,
+        "fixed": 2400,
+        "variable": 75710,
+        "expense": 78110
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "date": "2026-10-14",
+      "month": 10,
+      "income": 1213,
+      "fixed": 1200,
+      "variable": 130386,
+      "expense": 131586,
+      "reported": {
+        "income": 1213,
+        "fixed": 1200,
+        "variable": 130386,
+        "expense": 131588
+      },
+      "note": "El total diario escrito es $1,315.88; los conceptos suman $1,315.86.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "date": "2026-10-15",
+      "month": 10,
+      "income": 480308,
+      "fixed": 1200,
+      "variable": 290901,
+      "expense": 292101,
+      "reported": {
+        "income": 480308,
+        "fixed": 1200,
+        "variable": 290901,
+        "expense": 292101
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "date": "2026-10-16",
+      "month": 10,
+      "income": 1204,
+      "fixed": 3900,
+      "variable": 18500,
+      "expense": 22400,
+      "reported": {
+        "income": 1204,
+        "fixed": 3900,
+        "variable": 18500,
+        "expense": 22400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "date": "2026-10-17",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 18239,
+      "expense": 18239,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 18239,
+        "expense": 18239
+      },
+      "note": "La imagen solo indica el importe del gasto variable, sin concepto.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-17.jpg"
+    },
+    {
+      "date": "2026-10-18",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 75530,
+      "expense": 75530,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 75530,
+        "expense": 75530
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "date": "2026-10-19",
+      "month": 10,
+      "income": 1270,
+      "fixed": 5102,
+      "variable": 14900,
+      "expense": 20002,
+      "reported": {
+        "income": 1270,
+        "fixed": 5102,
+        "variable": 14900,
+        "expense": 20002
+      },
+      "note": "El total anotado es $149 + $51.02.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "date": "2026-10-20",
+      "month": 10,
+      "income": 91217,
+      "fixed": 3400,
+      "variable": 7900,
+      "expense": 11300,
+      "reported": {
+        "income": 91217,
+        "fixed": 3400,
+        "variable": 7900,
+        "expense": 11300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "date": "2026-10-21",
+      "month": 10,
+      "income": 1216,
+      "fixed": 3800,
+      "variable": 6400,
+      "expense": 10200,
+      "reported": {
+        "income": 1216,
+        "fixed": 3800,
+        "variable": 6400,
+        "expense": 10200
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "date": "2026-10-22",
+      "month": 10,
+      "income": 6027,
+      "fixed": 3900,
+      "variable": 7550,
+      "expense": 11450,
+      "reported": {
+        "income": 6027,
+        "fixed": 3900,
+        "variable": 7550,
+        "expense": 11450
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "date": "2026-10-23",
+      "month": 10,
+      "income": 1025,
+      "fixed": 3200,
+      "variable": 90565,
+      "expense": 93765,
+      "reported": {
+        "income": 1027,
+        "fixed": 3200,
+        "variable": 90565,
+        "expense": 93765
+      },
+      "note": "Mercado Pago dice $0.25 y el total de ingresos $10.27. Se incluyen los $100 añadidos a Shine y a los totales.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "date": "2026-10-24",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 58261,
+      "expense": 58261,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 58261,
+        "expense": 58261
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-24.jpg"
+    },
+    {
+      "date": "2026-10-25",
+      "month": 10,
+      "income": 0,
+      "fixed": 0,
+      "variable": 77850,
+      "expense": 77850,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 77850,
+        "expense": 77850
+      },
+      "note": "El gimnasio se conserva como variable, tal como está clasificado en la imagen.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-25.jpg"
+    },
+    {
+      "date": "2026-10-26",
+      "month": 10,
+      "income": 1278,
+      "fixed": 3800,
+      "variable": 56905,
+      "expense": 60705,
+      "reported": {
+        "income": 1278,
+        "fixed": 3800,
+        "variable": 56905,
+        "expense": 60705
+      },
+      "note": "Se incluyen los $5 adicionales de metro anotados sobre el importe.",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "date": "2026-10-27",
+      "month": 10,
+      "income": 31208,
+      "fixed": 3400,
+      "variable": 42118,
+      "expense": 45518,
+      "reported": {
+        "income": 31208,
+        "fixed": 3400,
+        "variable": 42118,
+        "expense": 45518
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "date": "2026-10-28",
+      "month": 10,
+      "income": 1207,
+      "fixed": 3400,
+      "variable": 5900,
+      "expense": 9300,
+      "reported": {
+        "income": 1207,
+        "fixed": 3400,
+        "variable": 5900,
+        "expense": 9300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "date": "2026-10-29",
+      "month": 10,
+      "income": 1203,
+      "fixed": 1800,
+      "variable": 4500,
+      "expense": 6300,
+      "reported": {
+        "income": 1203,
+        "fixed": 1800,
+        "variable": 4500,
+        "expense": 6300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "date": "2026-10-30",
+      "month": 10,
+      "income": 480302,
+      "fixed": 5400,
+      "variable": 23900,
+      "expense": 29300,
+      "reported": {
+        "income": 480302,
+        "fixed": 5400,
+        "variable": 23900,
+        "expense": 29300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "date": "2026-10-31",
+      "month": 10,
+      "income": 0,
+      "fixed": 500,
+      "variable": 4296,
+      "expense": 4796,
+      "reported": {
+        "income": 0,
+        "fixed": 500,
+        "variable": 4296,
+        "expense": 4796
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-31.jpg"
+    },
+    {
+      "date": "2026-11-01",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 27365,
+      "expense": 27365,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 27365,
+        "expense": 27365
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-01.jpg"
+    },
+    {
+      "date": "2026-11-02",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-02.jpg"
+    },
+    {
+      "date": "2026-11-03",
+      "month": 11,
+      "income": 31207,
+      "fixed": 3400,
+      "variable": 0,
+      "expense": 3400,
+      "reported": {
+        "income": 31207,
+        "fixed": 3400,
+        "variable": 0,
+        "expense": 3400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "date": "2026-11-04",
+      "month": 11,
+      "income": 1354,
+      "fixed": 4700,
+      "variable": 27467,
+      "expense": 32167,
+      "reported": {
+        "income": 1354,
+        "fixed": 4700,
+        "variable": 27467,
+        "expense": 32167
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "date": "2026-11-05",
+      "month": 11,
+      "income": 1354,
+      "fixed": 2400,
+      "variable": 8000,
+      "expense": 10400,
+      "reported": {
+        "income": 1354,
+        "fixed": 2400,
+        "variable": 8000,
+        "expense": 10400
+      },
+      "note": "Confirmado por el usuario: pasaje de camión $24.00.",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "date": "2026-11-06",
+      "month": 11,
+      "income": 110,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 110,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-06.jpg"
+    },
+    {
+      "date": "2026-11-07",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 380810,
+      "expense": 380810,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 380704,
+        "expense": 380704
+      },
+      "note": "Confirmado por el usuario: regalo Gustavo $959.00 y báscula $161.06. Los conceptos suman $3,808.10; el total escrito es $3,807.04 (diferencia de $1.06).",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "date": "2026-11-08",
+      "month": 11,
+      "income": 10000,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 10000,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-08.jpg"
+    },
+    {
+      "date": "2026-11-09",
+      "month": 11,
+      "income": 449,
+      "fixed": 2200,
+      "variable": 10000,
+      "expense": 12200,
+      "reported": {
+        "income": 449,
+        "fixed": 2200,
+        "variable": 10000,
+        "expense": 12200
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "date": "2026-11-10",
+      "month": 11,
+      "income": 1385,
+      "fixed": 3400,
+      "variable": 9900,
+      "expense": 13300,
+      "reported": {
+        "income": 1385,
+        "fixed": 3400,
+        "variable": 9900,
+        "expense": 13300
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "date": "2026-11-11",
+      "month": 11,
+      "income": 1383,
+      "fixed": 3495,
+      "variable": 6000,
+      "expense": 9495,
+      "reported": {
+        "income": 1383,
+        "fixed": 3495,
+        "variable": 6000,
+        "expense": 9495
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "date": "2026-11-12",
+      "month": 11,
+      "income": 1359,
+      "fixed": 2400,
+      "variable": 32000,
+      "expense": 34400,
+      "reported": {
+        "income": 1359,
+        "fixed": 2400,
+        "variable": 32000,
+        "expense": 34400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "date": "2026-11-13",
+      "month": 11,
+      "income": 1361,
+      "fixed": 3400,
+      "variable": 6000,
+      "expense": 9400,
+      "reported": {
+        "income": 1361,
+        "fixed": 3400,
+        "variable": 6000,
+        "expense": 9400
+      },
+      "note": "Confirmado por el usuario: Mercado Pago $1.61.",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "date": "2026-11-14",
+      "month": 11,
+      "income": 479100,
+      "fixed": 0,
+      "variable": 15900,
+      "expense": 15900,
+      "reported": {
+        "income": 479100,
+        "fixed": 0,
+        "variable": 15900,
+        "expense": 15900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-14.jpg"
+    },
+    {
+      "date": "2026-11-15",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 0,
+      "expense": 0,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 0,
+        "expense": 0
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-15.jpg"
+    },
+    {
+      "date": "2026-11-16",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 94248,
+      "expense": 94248,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 94248,
+        "expense": 94248
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-16.jpg"
+    },
+    {
+      "date": "2026-11-17",
+      "month": 11,
+      "income": 31384,
+      "fixed": 3400,
+      "variable": 8000,
+      "expense": 11400,
+      "reported": {
+        "income": 31384,
+        "fixed": 3400,
+        "variable": 8000,
+        "expense": 11400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "date": "2026-11-18",
+      "month": 11,
+      "income": 1258,
+      "fixed": 3400,
+      "variable": 2500,
+      "expense": 5900,
+      "reported": {
+        "income": 1258,
+        "fixed": 3400,
+        "variable": 2500,
+        "expense": 5900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "date": "2026-11-19",
+      "month": 11,
+      "income": 1254,
+      "fixed": 23400,
+      "variable": 6000,
+      "expense": 29400,
+      "reported": {
+        "income": 1254,
+        "fixed": 23400,
+        "variable": 6000,
+        "expense": 29400
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "date": "2026-11-20",
+      "month": 11,
+      "income": 1252,
+      "fixed": 5102,
+      "variable": 19400,
+      "expense": 24502,
+      "reported": {
+        "income": 1252,
+        "fixed": 5102,
+        "variable": 19400,
+        "expense": 24502
+      },
+      "note": "La flecha entre los ingresos intercambia $12 y $0.52. Amazon Prime se conserva como variable.",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "date": "2026-11-21",
+      "month": 11,
+      "income": 0,
+      "fixed": 1700,
+      "variable": 65090,
+      "expense": 66790,
+      "reported": {
+        "income": 0,
+        "fixed": 1700,
+        "variable": 65090,
+        "expense": 66790
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "date": "2026-11-22",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 53428,
+      "expense": 53428,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 53428,
+        "expense": 53428
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-22.jpg"
+    },
+    {
+      "date": "2026-11-23",
+      "month": 11,
+      "income": 31346,
+      "fixed": 5200,
+      "variable": 2500,
+      "expense": 7700,
+      "reported": {
+        "income": 31346,
+        "fixed": 5200,
+        "variable": 2500,
+        "expense": 7700
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "date": "2026-11-24",
+      "month": 11,
+      "income": 48413,
+      "fixed": 2200,
+      "variable": 3800,
+      "expense": 6000,
+      "reported": {
+        "income": 48413,
+        "fixed": 2200,
+        "variable": 3800,
+        "expense": 6000
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "date": "2026-11-25",
+      "month": 11,
+      "income": 1282,
+      "fixed": 62200,
+      "variable": 39500,
+      "expense": 101700,
+      "reported": {
+        "income": 1282,
+        "fixed": 62200,
+        "variable": 39500,
+        "expense": 101700
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "date": "2026-11-26",
+      "month": 11,
+      "income": 1238,
+      "fixed": 3400,
+      "variable": 8500,
+      "expense": 11900,
+      "reported": {
+        "income": 1238,
+        "fixed": 3400,
+        "variable": 8500,
+        "expense": 11900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "date": "2026-11-27",
+      "month": 11,
+      "income": 20,
+      "fixed": 1000,
+      "variable": 87606,
+      "expense": 88606,
+      "reported": {
+        "income": 20,
+        "fixed": 1000,
+        "variable": 87606,
+        "expense": 88606
+      },
+      "note": "El total final está rotulado como ingresos, pero corresponde a gastos.",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "month": 11,
+      "income": 0,
+      "fixed": 0,
+      "variable": 36808,
+      "expense": 36808,
+      "reported": {
+        "income": 0,
+        "fixed": 0,
+        "variable": 36808,
+        "expense": 36808
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-28.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "month": 11,
+      "income": 0,
+      "fixed": 5900,
+      "variable": 0,
+      "expense": 5900,
+      "reported": {
+        "income": 0,
+        "fixed": 5900,
+        "variable": 0,
+        "expense": 5900
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-29.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "month": 11,
+      "income": 570358,
+      "fixed": 6200,
+      "variable": 35291,
+      "expense": 41491,
+      "reported": {
+        "income": 570358,
+        "fixed": 6200,
+        "variable": 35291,
+        "expense": 41491
+      },
+      "note": "",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "T001",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 20000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T002",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "income",
+      "description": "Pasaje camión",
+      "amount": 2200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T003",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 1,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T004",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T005",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "variable",
+      "description": "Rebanada de pizza",
+      "amount": 2800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T006",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "variable",
+      "description": "Cómic US #2",
+      "amount": 18900,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T007",
+      "date": "2026-09-01",
+      "month": 9,
+      "kind": "variable",
+      "description": "Comida KFC",
+      "amount": 14900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "T008",
+      "date": "2026-09-02",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 10000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "T009",
+      "date": "2026-09-02",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 38,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "T010",
+      "date": "2026-09-02",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "T011",
+      "date": "2026-09-02",
+      "month": 9,
+      "kind": "variable",
+      "description": "Bolsa de regalo",
+      "amount": 2300,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "T012",
+      "date": "2026-09-02",
+      "month": 9,
+      "kind": "variable",
+      "description": "Propina chofer",
+      "amount": 800,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "T013",
+      "date": "2026-09-03",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 5500,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "id": "T014",
+      "date": "2026-09-03",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 24,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "id": "T015",
+      "date": "2026-09-03",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "id": "T016",
+      "date": "2026-09-03",
+      "month": 9,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 2800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "id": "T017",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 500,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T018",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 25,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T019",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T020",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "variable",
+      "description": "Chocolate",
+      "amount": 3500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T021",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "variable",
+      "description": "Comida corrida",
+      "amount": 9000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T022",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "variable",
+      "description": "Gringa al pastor",
+      "amount": 3000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T023",
+      "date": "2026-09-04",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pasaje Memo",
+      "amount": 2000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "T024",
+      "date": "2026-09-05",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 2000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "T025",
+      "date": "2026-09-05",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "T026",
+      "date": "2026-09-05",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "T027",
+      "date": "2026-09-05",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metrobús",
+      "amount": 600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "T028",
+      "date": "2026-09-05",
+      "month": 9,
+      "kind": "variable",
+      "description": "Helados",
+      "amount": 7000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "T029",
+      "date": "2026-09-06",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1109,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-06.jpg"
+    },
+    {
+      "id": "T030",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 21200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T031",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 84,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T032",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 6500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T033",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T034",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pasaje Memo",
+      "amount": 4000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T035",
+      "date": "2026-09-07",
+      "month": 9,
+      "kind": "variable",
+      "description": "Multímetro",
+      "amount": 69500,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "T036",
+      "date": "2026-09-08",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "id": "T037",
+      "date": "2026-09-08",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 28,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "id": "T038",
+      "date": "2026-09-08",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "id": "T039",
+      "date": "2026-09-08",
+      "month": 9,
+      "kind": "variable",
+      "description": "Comida C.T.",
+      "amount": 20000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "id": "T040",
+      "date": "2026-09-09",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 28,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-09.jpg"
+    },
+    {
+      "id": "T041",
+      "date": "2026-09-09",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-09.jpg"
+    },
+    {
+      "id": "T042",
+      "date": "2026-09-09",
+      "month": 9,
+      "kind": "variable",
+      "description": "Boletos Cars 2",
+      "amount": 10400,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-09.jpg"
+    },
+    {
+      "id": "T043",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T044",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 27,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T045",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 3600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T046",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "variable",
+      "description": "Nutrisa",
+      "amount": 18000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T047",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 19000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T048",
+      "date": "2026-09-10",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 20000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "T049",
+      "date": "2026-09-11",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "T050",
+      "date": "2026-09-11",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 15,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "T051",
+      "date": "2026-09-11",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 10000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "T052",
+      "date": "2026-09-11",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "T053",
+      "date": "2026-09-11",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 15900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "T054",
+      "date": "2026-09-12",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-12.jpg"
+    },
+    {
+      "id": "T055",
+      "date": "2026-09-12",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-12.jpg"
+    },
+    {
+      "id": "T056",
+      "date": "2026-09-12",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-12.jpg"
+    },
+    {
+      "id": "T057",
+      "date": "2026-09-13",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "T058",
+      "date": "2026-09-13",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "T059",
+      "date": "2026-09-13",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "T060",
+      "date": "2026-09-13",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "T061",
+      "date": "2026-09-13",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 15900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "T062",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T063",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T064",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 34,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T065",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1100,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T066",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T067",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "variable",
+      "description": "Comida C.T.",
+      "amount": 15500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T068",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "variable",
+      "description": "Materiales 2",
+      "amount": 21799,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T069",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "variable",
+      "description": "Display",
+      "amount": 4350,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T070",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "variable",
+      "description": "Materiales 3",
+      "amount": 7820,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T071",
+      "date": "2026-09-14",
+      "month": 9,
+      "kind": "variable",
+      "description": "Cyclone IV",
+      "amount": 78148,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "T072",
+      "date": "2026-09-15",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 13,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-15.jpg"
+    },
+    {
+      "id": "T073",
+      "date": "2026-09-15",
+      "month": 9,
+      "kind": "fixed",
+      "description": "YouTube Premium",
+      "amount": 9900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-15.jpg"
+    },
+    {
+      "id": "T074",
+      "date": "2026-09-15",
+      "month": 9,
+      "kind": "variable",
+      "description": "Cena",
+      "amount": 9300,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-15.jpg"
+    },
+    {
+      "id": "T075",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1300,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T076",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 27,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T077",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T078",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T079",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 4000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T080",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Burger King",
+      "amount": 21800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T081",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Casillero",
+      "amount": 20000,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T082",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Copias",
+      "amount": 900,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T083",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Gel",
+      "amount": 4600,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T084",
+      "date": "2026-09-17",
+      "month": 9,
+      "kind": "variable",
+      "description": "Memo",
+      "amount": 2000,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "T085",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 600,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T086",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 18,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T087",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T088",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T089",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 15900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T090",
+      "date": "2026-09-18",
+      "month": 9,
+      "kind": "variable",
+      "description": "Acondicionador",
+      "amount": 12200,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "T091",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1500,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T092",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 7000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T093",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metrobús",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T094",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Seguro TDC",
+      "amount": 1702,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T095",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2900,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T096",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "variable",
+      "description": "Bebida energizante",
+      "amount": 2200,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T097",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "variable",
+      "description": "Rappi",
+      "amount": 6900,
+      "category": "Compras sin detalle",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T098",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "variable",
+      "description": "Burger King",
+      "amount": 33800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T099",
+      "date": "2026-09-19",
+      "month": 9,
+      "kind": "variable",
+      "description": "Chedraui",
+      "amount": 5200,
+      "category": "Compras sin detalle",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "T100",
+      "date": "2026-09-20",
+      "month": 9,
+      "kind": "variable",
+      "description": "Tang Nano 9K",
+      "amount": 33545,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-20.jpg"
+    },
+    {
+      "id": "T101",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T102",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 25,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T103",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 30000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T104",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T105",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T106",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Google One",
+      "amount": 9900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T107",
+      "date": "2026-09-21",
+      "month": 9,
+      "kind": "variable",
+      "description": "Materiales UNIT",
+      "amount": 27700,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "T108",
+      "date": "2026-09-22",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1500,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "id": "T109",
+      "date": "2026-09-22",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 13,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "id": "T110",
+      "date": "2026-09-22",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "id": "T111",
+      "date": "2026-09-22",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "id": "T112",
+      "date": "2026-09-23",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "T113",
+      "date": "2026-09-23",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 17,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "T114",
+      "date": "2026-09-23",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "T115",
+      "date": "2026-09-23",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Amazon Prime",
+      "amount": 9900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "T116",
+      "date": "2026-09-23",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Smart Fit",
+      "amount": 60000,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "T117",
+      "date": "2026-09-24",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "id": "T118",
+      "date": "2026-09-24",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 16,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "id": "T119",
+      "date": "2026-09-24",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "id": "T120",
+      "date": "2026-09-24",
+      "month": 9,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 10003,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "id": "T121",
+      "date": "2026-09-25",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "T122",
+      "date": "2026-09-25",
+      "month": 9,
+      "kind": "variable",
+      "description": "Burger King",
+      "amount": 9900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "T123",
+      "date": "2026-09-25",
+      "month": 9,
+      "kind": "variable",
+      "description": "Electrolit",
+      "amount": 3500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "T124",
+      "date": "2026-09-25",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 5500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "T125",
+      "date": "2026-09-25",
+      "month": 9,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 3655,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "T126",
+      "date": "2026-09-26",
+      "month": 9,
+      "kind": "variable",
+      "description": "Fresas",
+      "amount": 9145,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-26.jpg"
+    },
+    {
+      "id": "T127",
+      "date": "2026-09-26",
+      "month": 9,
+      "kind": "variable",
+      "description": "Fortnite",
+      "amount": 5520,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-26.jpg"
+    },
+    {
+      "id": "T128",
+      "date": "2026-09-27",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 30000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-27.jpg"
+    },
+    {
+      "id": "T129",
+      "date": "2026-09-27",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 5900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-27.jpg"
+    },
+    {
+      "id": "T130",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T131",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 3100,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T132",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T133",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Boletos A. Doom",
+      "amount": 9700,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T134",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Boletos A. End",
+      "amount": 22600,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T135",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T136",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Mixue",
+      "amount": 9000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T137",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pasaje Memo",
+      "amount": 2100,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T138",
+      "date": "2026-09-28",
+      "month": 9,
+      "kind": "variable",
+      "description": "Pastes",
+      "amount": 5800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "T139",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 700,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T140",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 13,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T141",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T142",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 567,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T143",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "variable",
+      "description": "Alejandro",
+      "amount": 567,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T144",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "variable",
+      "description": "Impresión título",
+      "amount": 1500,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T145",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "variable",
+      "description": "Cuadro título",
+      "amount": 11000,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T146",
+      "date": "2026-09-29",
+      "month": 9,
+      "kind": "variable",
+      "description": "Ajuste anotado de Alejandro",
+      "amount": -567,
+      "category": "Ajustes",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "T147",
+      "date": "2026-09-30",
+      "month": 9,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "T148",
+      "date": "2026-09-30",
+      "month": 9,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "T149",
+      "date": "2026-09-30",
+      "month": 9,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 12,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "T150",
+      "date": "2026-09-30",
+      "month": 9,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2700,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "T151",
+      "date": "2026-09-30",
+      "month": 9,
+      "kind": "variable",
+      "description": "Chocolate b.",
+      "amount": 4000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "T152",
+      "date": "2026-10-01",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 2400,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "T153",
+      "date": "2026-10-01",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 10,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "T154",
+      "date": "2026-10-01",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "T155",
+      "date": "2026-10-01",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "T156",
+      "date": "2026-10-01",
+      "month": 10,
+      "kind": "variable",
+      "description": "Desayuno McDonald’s",
+      "amount": 9900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "T157",
+      "date": "2026-10-02",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 36,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-02.jpg"
+    },
+    {
+      "id": "T158",
+      "date": "2026-10-02",
+      "month": 10,
+      "kind": "variable",
+      "description": "Crema para peinar",
+      "amount": 16296,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-02.jpg"
+    },
+    {
+      "id": "T159",
+      "date": "2026-10-02",
+      "month": 10,
+      "kind": "variable",
+      "description": "Creatina",
+      "amount": 30992,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-02.jpg"
+    },
+    {
+      "id": "T160",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T161",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T162",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T163",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "variable",
+      "description": "Revistas",
+      "amount": 20700,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T164",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 3521,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T165",
+      "date": "2026-10-03",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 4247,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "T166",
+      "date": "2026-10-04",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber Pro",
+      "amount": 7000,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-04.jpg"
+    },
+    {
+      "id": "T167",
+      "date": "2026-10-04",
+      "month": 10,
+      "kind": "variable",
+      "description": "KFC",
+      "amount": 10992,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-04.jpg"
+    },
+    {
+      "id": "T168",
+      "date": "2026-10-05",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "T169",
+      "date": "2026-10-05",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 179,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "T170",
+      "date": "2026-10-05",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "T171",
+      "date": "2026-10-05",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "T172",
+      "date": "2026-10-05",
+      "month": 10,
+      "kind": "variable",
+      "description": "Gomitas",
+      "amount": 2500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "T173",
+      "date": "2026-10-06",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 2400,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "T174",
+      "date": "2026-10-06",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 3,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "T175",
+      "date": "2026-10-06",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "T176",
+      "date": "2026-10-06",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "T177",
+      "date": "2026-10-06",
+      "month": 10,
+      "kind": "variable",
+      "description": "Comida D.K.",
+      "amount": 21500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "T178",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T179",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 13,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T180",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T181",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T182",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 5500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T183",
+      "date": "2026-10-07",
+      "month": 10,
+      "kind": "variable",
+      "description": "Vive 100",
+      "amount": 2000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "T184",
+      "date": "2026-10-08",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "id": "T185",
+      "date": "2026-10-08",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 7,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "id": "T186",
+      "date": "2026-10-08",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metrobús",
+      "amount": 600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "id": "T187",
+      "date": "2026-10-08",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "id": "T188",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T189",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 5,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T190",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T191",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T192",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "variable",
+      "description": "Materiales UNIT",
+      "amount": 14800,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T193",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "variable",
+      "description": "Fuente de voltaje",
+      "amount": 17100,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T194",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "variable",
+      "description": "Vive 100",
+      "amount": 2200,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T195",
+      "date": "2026-10-09",
+      "month": 10,
+      "kind": "variable",
+      "description": "Chicles",
+      "amount": 1500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "T196",
+      "date": "2026-10-10",
+      "month": 10,
+      "kind": "variable",
+      "description": "Protoboards",
+      "amount": 19435,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-10.jpg"
+    },
+    {
+      "id": "T197",
+      "date": "2026-10-12",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 2000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "T198",
+      "date": "2026-10-12",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 30000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "T199",
+      "date": "2026-10-12",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 15,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "T200",
+      "date": "2026-10-12",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 5000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "T201",
+      "date": "2026-10-12",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "T202",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1500,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T203",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 7,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T204",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T205",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "variable",
+      "description": "Rappi Pro",
+      "amount": 6900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T206",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "variable",
+      "description": "Termo",
+      "amount": 24910,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T207",
+      "date": "2026-10-13",
+      "month": 10,
+      "kind": "variable",
+      "description": "Regalo Renatha",
+      "amount": 43900,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "T208",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T209",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 13,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T210",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T211",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "variable",
+      "description": "Vips",
+      "amount": 10900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T212",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "variable",
+      "description": "DiDi 1",
+      "amount": 3680,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T213",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "variable",
+      "description": "DiDi 2",
+      "amount": 28991,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T214",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "variable",
+      "description": "Comida",
+      "amount": 10000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T215",
+      "date": "2026-10-14",
+      "month": 10,
+      "kind": "variable",
+      "description": "Regalo Renatha 2",
+      "amount": 76815,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "T216",
+      "date": "2026-10-15",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "T217",
+      "date": "2026-10-15",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 8,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "T218",
+      "date": "2026-10-15",
+      "month": 10,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "T219",
+      "date": "2026-10-15",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "T220",
+      "date": "2026-10-15",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pencil",
+      "amount": 290901,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "T221",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T222",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 4,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T223",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T224",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T225",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T226",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "variable",
+      "description": "Bebidas",
+      "amount": 8500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T227",
+      "date": "2026-10-16",
+      "month": 10,
+      "kind": "variable",
+      "description": "Memo",
+      "amount": 2000,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "T228",
+      "date": "2026-10-17",
+      "month": 10,
+      "kind": "variable",
+      "description": "Sin concepto en el registro",
+      "amount": 18239,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-17.jpg"
+    },
+    {
+      "id": "T229",
+      "date": "2026-10-18",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber 1",
+      "amount": 11695,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "id": "T230",
+      "date": "2026-10-18",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber 2",
+      "amount": 15492,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "id": "T231",
+      "date": "2026-10-18",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber 3",
+      "amount": 16343,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "id": "T232",
+      "date": "2026-10-18",
+      "month": 10,
+      "kind": "variable",
+      "description": "Sushi",
+      "amount": 32000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "id": "T233",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T234",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 70,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T235",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T236",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T237",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Seguro TDC",
+      "amount": 1702,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T238",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "variable",
+      "description": "Rappi Pro",
+      "amount": 6900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T239",
+      "date": "2026-10-19",
+      "month": 10,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "T240",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T241",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "income",
+      "description": "Gimnasio",
+      "amount": 60000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T242",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 17,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T243",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T244",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T245",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "variable",
+      "description": "Gomitas",
+      "amount": 1000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T246",
+      "date": "2026-10-20",
+      "month": 10,
+      "kind": "variable",
+      "description": "Cables Dupont",
+      "amount": 6900,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "T247",
+      "date": "2026-10-21",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "T248",
+      "date": "2026-10-21",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 16,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "T249",
+      "date": "2026-10-21",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "T250",
+      "date": "2026-10-21",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 2600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "T251",
+      "date": "2026-10-21",
+      "month": 10,
+      "kind": "variable",
+      "description": "Cafetería",
+      "amount": 6400,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "T252",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 6000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T253",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 27,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T254",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T255",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T256",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "variable",
+      "description": "Agua",
+      "amount": 2050,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T257",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "variable",
+      "description": "Chocolate",
+      "amount": 3500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T258",
+      "date": "2026-10-22",
+      "month": 10,
+      "kind": "variable",
+      "description": "Café",
+      "amount": 2000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "T259",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T260",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 25,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T261",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 2000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T262",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T263",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T264",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "Salida (H)",
+      "amount": 36000,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T265",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "Oxxo",
+      "amount": 5200,
+      "category": "Compras sin detalle",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T266",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "Shine",
+      "amount": 30000,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T267",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "DiDi 1",
+      "amount": 7565,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T268",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "variable",
+      "description": "DiDi 2",
+      "amount": 3800,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "T269",
+      "date": "2026-10-24",
+      "month": 10,
+      "kind": "variable",
+      "description": "Soporte tablet",
+      "amount": 36716,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-24.jpg"
+    },
+    {
+      "id": "T270",
+      "date": "2026-10-24",
+      "month": 10,
+      "kind": "variable",
+      "description": "Bebidas",
+      "amount": 21545,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-24.jpg"
+    },
+    {
+      "id": "T271",
+      "date": "2026-10-25",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 17850,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-25.jpg"
+    },
+    {
+      "id": "T272",
+      "date": "2026-10-25",
+      "month": 10,
+      "kind": "variable",
+      "description": "Gimnasio",
+      "amount": 60000,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-25.jpg"
+    },
+    {
+      "id": "T273",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T274",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 78,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T275",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 2000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T276",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T277",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metrobús",
+      "amount": 600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T278",
+      "date": "2026-10-26",
+      "month": 10,
+      "kind": "variable",
+      "description": "Regalo Xiwei",
+      "amount": 56905,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "T279",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T280",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 8,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T281",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T282",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T283",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "variable",
+      "description": "Disfraz",
+      "amount": 35118,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T284",
+      "date": "2026-10-27",
+      "month": 10,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 7000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "T285",
+      "date": "2026-10-28",
+      "month": 10,
+      "kind": "income",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "T286",
+      "date": "2026-10-28",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 7,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "T287",
+      "date": "2026-10-28",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "T288",
+      "date": "2026-10-28",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "T289",
+      "date": "2026-10-28",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 5900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "T290",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T291",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 3,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T292",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T293",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metrobús",
+      "amount": 600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T294",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "variable",
+      "description": "Kermescam",
+      "amount": 3500,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T295",
+      "date": "2026-10-29",
+      "month": 10,
+      "kind": "variable",
+      "description": "Memo",
+      "amount": 1000,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "T296",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T297",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 2,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T298",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T299",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T300",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 3000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T301",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "variable",
+      "description": "Bebidas",
+      "amount": 5000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T302",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 15900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T303",
+      "date": "2026-10-30",
+      "month": 10,
+      "kind": "variable",
+      "description": "Agua",
+      "amount": 3000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "T304",
+      "date": "2026-10-31",
+      "month": 10,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-31.jpg"
+    },
+    {
+      "id": "T305",
+      "date": "2026-10-31",
+      "month": 10,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 4296,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-10-31.jpg"
+    },
+    {
+      "id": "T306",
+      "date": "2026-11-01",
+      "month": 11,
+      "kind": "variable",
+      "description": "Kraven",
+      "amount": 15000,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-01.jpg"
+    },
+    {
+      "id": "T307",
+      "date": "2026-11-01",
+      "month": 11,
+      "kind": "variable",
+      "description": "KFC",
+      "amount": 2565,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-01.jpg"
+    },
+    {
+      "id": "T308",
+      "date": "2026-11-01",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 9800,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-01.jpg"
+    },
+    {
+      "id": "T309",
+      "date": "2026-11-03",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "id": "T310",
+      "date": "2026-11-03",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 7,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "id": "T311",
+      "date": "2026-11-03",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "id": "T312",
+      "date": "2026-11-03",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "id": "T313",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T314",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 154,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T315",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 3500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T316",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T317",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "variable",
+      "description": "KFC",
+      "amount": 14700,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T318",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 9200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T319",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "variable",
+      "description": "Alejandro",
+      "amount": 1067,
+      "category": "Sin clasificar",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T320",
+      "date": "2026-11-04",
+      "month": 11,
+      "kind": "variable",
+      "description": "Jugo de naranja",
+      "amount": 2500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "T321",
+      "date": "2026-11-05",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "id": "T322",
+      "date": "2026-11-05",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 154,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "id": "T323",
+      "date": "2026-11-05",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "id": "T324",
+      "date": "2026-11-05",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "id": "T325",
+      "date": "2026-11-06",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 110,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-06.jpg"
+    },
+    {
+      "id": "T326",
+      "date": "2026-11-07",
+      "month": 11,
+      "kind": "variable",
+      "description": "Croquetas",
+      "amount": 189756,
+      "category": "Mascotas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "id": "T327",
+      "date": "2026-11-07",
+      "month": 11,
+      "kind": "variable",
+      "description": "Regalo Sofía",
+      "amount": 79048,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "id": "T328",
+      "date": "2026-11-07",
+      "month": 11,
+      "kind": "variable",
+      "description": "Regalo Gustavo",
+      "amount": 95900,
+      "category": "Compras y regalos",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "id": "T329",
+      "date": "2026-11-07",
+      "month": 11,
+      "kind": "variable",
+      "description": "Báscula",
+      "amount": 16106,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "id": "T330",
+      "date": "2026-11-08",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 10000,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-08.jpg"
+    },
+    {
+      "id": "T331",
+      "date": "2026-11-09",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 449,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "T332",
+      "date": "2026-11-09",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "T333",
+      "date": "2026-11-09",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "T334",
+      "date": "2026-11-09",
+      "month": 11,
+      "kind": "variable",
+      "description": "Café",
+      "amount": 2000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "T335",
+      "date": "2026-11-09",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "T336",
+      "date": "2026-11-10",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "T337",
+      "date": "2026-11-10",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 185,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "T338",
+      "date": "2026-11-10",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "T339",
+      "date": "2026-11-10",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "T340",
+      "date": "2026-11-10",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 9900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "T341",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T342",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 183,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T343",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T344",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T345",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Seguro",
+      "amount": 95,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T346",
+      "date": "2026-11-11",
+      "month": 11,
+      "kind": "variable",
+      "description": "Ensalada",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "T347",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T348",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 159,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T349",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T350",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T351",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "variable",
+      "description": "Bebidas",
+      "amount": 20000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T352",
+      "date": "2026-11-12",
+      "month": 11,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "T353",
+      "date": "2026-11-13",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "T354",
+      "date": "2026-11-13",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 161,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "T355",
+      "date": "2026-11-13",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "T356",
+      "date": "2026-11-13",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "T357",
+      "date": "2026-11-13",
+      "month": 11,
+      "kind": "variable",
+      "description": "Ensalada",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "T358",
+      "date": "2026-11-14",
+      "month": 11,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-14.jpg"
+    },
+    {
+      "id": "T359",
+      "date": "2026-11-14",
+      "month": 11,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 15900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-14.jpg"
+    },
+    {
+      "id": "T360",
+      "date": "2026-11-16",
+      "month": 11,
+      "kind": "variable",
+      "description": "Control Xbox",
+      "amount": 94248,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-16.jpg"
+    },
+    {
+      "id": "T361",
+      "date": "2026-11-17",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "T362",
+      "date": "2026-11-17",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 184,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "T363",
+      "date": "2026-11-17",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "T364",
+      "date": "2026-11-17",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "T365",
+      "date": "2026-11-17",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "T366",
+      "date": "2026-11-18",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "T367",
+      "date": "2026-11-18",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 58,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "T368",
+      "date": "2026-11-18",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "T369",
+      "date": "2026-11-18",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "T370",
+      "date": "2026-11-18",
+      "month": 11,
+      "kind": "variable",
+      "description": "Jugo de naranja",
+      "amount": 2500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "T371",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T372",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 54,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T373",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T374",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T375",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Recarga AT&T",
+      "amount": 20000,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T376",
+      "date": "2026-11-19",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "T377",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T378",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 52,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T379",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T380",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T381",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Seguro TDC",
+      "amount": 1702,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T382",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 6500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T383",
+      "date": "2026-11-20",
+      "month": 11,
+      "kind": "variable",
+      "description": "Amazon Prime",
+      "amount": 12900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "T384",
+      "date": "2026-11-21",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 500,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "T385",
+      "date": "2026-11-21",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "T386",
+      "date": "2026-11-21",
+      "month": 11,
+      "kind": "variable",
+      "description": "Uber",
+      "amount": 7995,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "T387",
+      "date": "2026-11-21",
+      "month": 11,
+      "kind": "variable",
+      "description": "Pay",
+      "amount": 28315,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "T388",
+      "date": "2026-11-21",
+      "month": 11,
+      "kind": "variable",
+      "description": "Kraven",
+      "amount": 28780,
+      "category": "Ocio",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "T389",
+      "date": "2026-11-22",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 8628,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-22.jpg"
+    },
+    {
+      "id": "T390",
+      "date": "2026-11-22",
+      "month": 11,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 44800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-22.jpg"
+    },
+    {
+      "id": "T391",
+      "date": "2026-11-23",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 31200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "T392",
+      "date": "2026-11-23",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 146,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "T393",
+      "date": "2026-11-23",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 4000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "T394",
+      "date": "2026-11-23",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "T395",
+      "date": "2026-11-23",
+      "month": 11,
+      "kind": "variable",
+      "description": "Jugo",
+      "amount": 2500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "T396",
+      "date": "2026-11-24",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 48387,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "T397",
+      "date": "2026-11-24",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 26,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "T398",
+      "date": "2026-11-24",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "T399",
+      "date": "2026-11-24",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "T400",
+      "date": "2026-11-24",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 3800,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "T401",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T402",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 82,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T403",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T404",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T405",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Smart Fit",
+      "amount": 60000,
+      "category": "Cuidado personal",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T406",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 4200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T407",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 8000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T408",
+      "date": "2026-11-25",
+      "month": 11,
+      "kind": "variable",
+      "description": "KFC",
+      "amount": 27300,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "T409",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 1200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T410",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 38,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T411",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T412",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 2400,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T413",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 6000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T414",
+      "date": "2026-11-26",
+      "month": 11,
+      "kind": "variable",
+      "description": "Jugo de naranja",
+      "amount": 2500,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "T415",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 20,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T416",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 1000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T417",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi 1",
+      "amount": 3800,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T418",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi 2",
+      "amount": 3600,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T419",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "Desayuno",
+      "amount": 5300,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T420",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "Pizza",
+      "amount": 30800,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T421",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "Cena",
+      "amount": 15000,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T422",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "Uber One",
+      "amount": 7000,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T423",
+      "date": "2026-11-27",
+      "month": 11,
+      "kind": "variable",
+      "description": "Tacos",
+      "amount": 22106,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "T424",
+      "date": "2026-11-28",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 34908,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-28.jpg"
+    },
+    {
+      "id": "T425",
+      "date": "2026-11-28",
+      "month": 11,
+      "kind": "variable",
+      "description": "Fresas",
+      "amount": 1900,
+      "category": "Alimentos y bebidas",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-28.jpg"
+    },
+    {
+      "id": "T426",
+      "date": "2026-11-29",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Disney+",
+      "amount": 5900,
+      "category": "Servicios y suscripciones",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-29.jpg"
+    },
+    {
+      "id": "T427",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "income",
+      "description": "Aporte familiar",
+      "amount": 91200,
+      "category": "Aportaciones y otros",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T428",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "income",
+      "description": "Nómina",
+      "amount": 479100,
+      "category": "Nómina",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T429",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "income",
+      "description": "Mercado Pago",
+      "amount": 58,
+      "category": "Mercado Pago",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T430",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje metro",
+      "amount": 5000,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T431",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "fixed",
+      "description": "Pasaje camión",
+      "amount": 1200,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T432",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "variable",
+      "description": "DiDi",
+      "amount": 3825,
+      "category": "Transporte",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T433",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "variable",
+      "description": "Plumas Amazon",
+      "amount": 15966,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "T434",
+      "date": "2026-11-30",
+      "month": 11,
+      "kind": "variable",
+      "description": "Plumas Walmart",
+      "amount": 15500,
+      "category": "Estudio y tecnología",
+      "uncertain": false,
+      "source": "assets/sources/2026-11-30.jpg"
+    }
+  ],
+  "months": [
+    {
+      "id": 9,
+      "name": "Septiembre",
+      "short": "Sep",
+      "reported": {
+        "income": 1139967,
+        "fixed": 168269,
+        "variable": 693020,
+        "balance": 265030,
+        "expense": 861289,
+        "calculatedBalance": 278678
+      },
+      "source": "assets/sources/2026-09-resumen.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Octubre",
+      "short": "Oct",
+      "reported": {
+        "income": 1173255,
+        "fixed": 75102,
+        "variable": 1200494,
+        "balance": -102341,
+        "expense": 1275596,
+        "calculatedBalance": -102341
+      },
+      "source": "assets/sources/2026-10-resumen.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Noviembre",
+      "short": "Nov",
+      "reported": {
+        "income": 1216867,
+        "fixed": 148497,
+        "variable": 986007,
+        "balance": 82363,
+        "expense": 1134504,
+        "calculatedBalance": 82363
+      },
+      "source": "assets/sources/2026-11-resumen.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "id": "2026-09-01",
+      "month": 9,
+      "title": "2026-09-01",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.31.08 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-01.jpg"
+    },
+    {
+      "id": "2026-09-02",
+      "month": 9,
+      "title": "2026-09-02",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.31.30 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-02.jpg"
+    },
+    {
+      "id": "2026-09-03",
+      "month": 9,
+      "title": "2026-09-03",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.31.38 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-03.jpg"
+    },
+    {
+      "id": "2026-09-04",
+      "month": 9,
+      "title": "2026-09-04",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.31.50 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-04.jpg"
+    },
+    {
+      "id": "2026-09-05",
+      "month": 9,
+      "title": "2026-09-05",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.31.56 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-05.jpg"
+    },
+    {
+      "id": "2026-09-06",
+      "month": 9,
+      "title": "2026-09-06",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.32.16 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-06.jpg"
+    },
+    {
+      "id": "2026-09-07",
+      "month": 9,
+      "title": "2026-09-07",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.32.24 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-07.jpg"
+    },
+    {
+      "id": "2026-09-08",
+      "month": 9,
+      "title": "2026-09-08",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.32.38 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-08.jpg"
+    },
+    {
+      "id": "2026-09-09",
+      "month": 9,
+      "title": "2026-09-09",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.32.44 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-09.jpg"
+    },
+    {
+      "id": "2026-09-10",
+      "month": 9,
+      "title": "2026-09-10",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.04 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-10.jpg"
+    },
+    {
+      "id": "2026-09-11",
+      "month": 9,
+      "title": "2026-09-11",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.13 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-11.jpg"
+    },
+    {
+      "id": "2026-09-12",
+      "month": 9,
+      "title": "2026-09-12",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.27 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-12.jpg"
+    },
+    {
+      "id": "2026-09-13",
+      "month": 9,
+      "title": "2026-09-13",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.37 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-13.jpg"
+    },
+    {
+      "id": "2026-09-14",
+      "month": 9,
+      "title": "2026-09-14",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.49 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-14.jpg"
+    },
+    {
+      "id": "2026-09-15",
+      "month": 9,
+      "title": "2026-09-15",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.33.58 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-15.jpg"
+    },
+    {
+      "id": "2026-09-16",
+      "month": 9,
+      "title": "2026-09-16",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.34.13 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-16.jpg"
+    },
+    {
+      "id": "2026-09-17",
+      "month": 9,
+      "title": "2026-09-17",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.34.19 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-17.jpg"
+    },
+    {
+      "id": "2026-09-18",
+      "month": 9,
+      "title": "2026-09-18",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.34.38 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-18.jpg"
+    },
+    {
+      "id": "2026-09-19",
+      "month": 9,
+      "title": "2026-09-19",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.34.46 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-19.jpg"
+    },
+    {
+      "id": "2026-09-20",
+      "month": 9,
+      "title": "2026-09-20",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.00 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-20.jpg"
+    },
+    {
+      "id": "2026-09-21",
+      "month": 9,
+      "title": "2026-09-21",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.07 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-21.jpg"
+    },
+    {
+      "id": "2026-09-22",
+      "month": 9,
+      "title": "2026-09-22",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.22 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-22.jpg"
+    },
+    {
+      "id": "2026-09-23",
+      "month": 9,
+      "title": "2026-09-23",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.29 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-23.jpg"
+    },
+    {
+      "id": "2026-09-24",
+      "month": 9,
+      "title": "2026-09-24",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.45 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-24.jpg"
+    },
+    {
+      "id": "2026-09-25",
+      "month": 9,
+      "title": "2026-09-25",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.35.51 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-25.jpg"
+    },
+    {
+      "id": "2026-09-26",
+      "month": 9,
+      "title": "2026-09-26",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.03 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-26.jpg"
+    },
+    {
+      "id": "2026-09-27",
+      "month": 9,
+      "title": "2026-09-27",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.09 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-27.jpg"
+    },
+    {
+      "id": "2026-09-28",
+      "month": 9,
+      "title": "2026-09-28",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.24 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-28.jpg"
+    },
+    {
+      "id": "2026-09-29",
+      "month": 9,
+      "title": "2026-09-29",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.29 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-29.jpg"
+    },
+    {
+      "id": "2026-09-30",
+      "month": 9,
+      "title": "2026-09-30",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.42 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-30.jpg"
+    },
+    {
+      "id": "resumen-9",
+      "month": 9,
+      "title": "Resumen de septiembre",
+      "type": "summary",
+      "file": "WhatsApp Image 2026-12-02 at 12.36.59 AM.jpeg",
+      "zip": "Septiembre.zip",
+      "path": "assets/sources/2026-09-resumen.jpg"
+    },
+    {
+      "id": "2026-10-01",
+      "month": 10,
+      "title": "2026-10-01",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.50.27 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-01.jpg"
+    },
+    {
+      "id": "2026-10-02",
+      "month": 10,
+      "title": "2026-10-02",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.50.42 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-02.jpg"
+    },
+    {
+      "id": "2026-10-03",
+      "month": 10,
+      "title": "2026-10-03",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.50.56 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-03.jpg"
+    },
+    {
+      "id": "2026-10-04",
+      "month": 10,
+      "title": "2026-10-04",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.51.03 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-04.jpg"
+    },
+    {
+      "id": "2026-10-05",
+      "month": 10,
+      "title": "2026-10-05",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.51.17 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-05.jpg"
+    },
+    {
+      "id": "2026-10-06",
+      "month": 10,
+      "title": "2026-10-06",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.51.27 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-06.jpg"
+    },
+    {
+      "id": "2026-10-07",
+      "month": 10,
+      "title": "2026-10-07",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.51.47 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-07.jpg"
+    },
+    {
+      "id": "2026-10-08",
+      "month": 10,
+      "title": "2026-10-08",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.51.54 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-08.jpg"
+    },
+    {
+      "id": "2026-10-09",
+      "month": 10,
+      "title": "2026-10-09",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.52.25 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-09.jpg"
+    },
+    {
+      "id": "2026-10-10",
+      "month": 10,
+      "title": "2026-10-10",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.52.34 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-10.jpg"
+    },
+    {
+      "id": "2026-10-11",
+      "month": 10,
+      "title": "2026-10-11",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.52.45 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-11.jpg"
+    },
+    {
+      "id": "2026-10-12",
+      "month": 10,
+      "title": "2026-10-12",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.52.59 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-12.jpg"
+    },
+    {
+      "id": "2026-10-13",
+      "month": 10,
+      "title": "2026-10-13",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.53.16 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-13.jpg"
+    },
+    {
+      "id": "2026-10-14",
+      "month": 10,
+      "title": "2026-10-14",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.53.39 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-14.jpg"
+    },
+    {
+      "id": "2026-10-15",
+      "month": 10,
+      "title": "2026-10-15",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.53.50 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-15.jpg"
+    },
+    {
+      "id": "2026-10-16",
+      "month": 10,
+      "title": "2026-10-16",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.53.59 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-16.jpg"
+    },
+    {
+      "id": "2026-10-17",
+      "month": 10,
+      "title": "2026-10-17",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.54.16 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-17.jpg"
+    },
+    {
+      "id": "2026-10-18",
+      "month": 10,
+      "title": "2026-10-18",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.54.22 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-18.jpg"
+    },
+    {
+      "id": "2026-10-19",
+      "month": 10,
+      "title": "2026-10-19",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.54.36 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-19.jpg"
+    },
+    {
+      "id": "2026-10-20",
+      "month": 10,
+      "title": "2026-10-20",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.54.48 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-20.jpg"
+    },
+    {
+      "id": "2026-10-21",
+      "month": 10,
+      "title": "2026-10-21",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.03 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-21.jpg"
+    },
+    {
+      "id": "2026-10-22",
+      "month": 10,
+      "title": "2026-10-22",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.13 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-22.jpg"
+    },
+    {
+      "id": "2026-10-23",
+      "month": 10,
+      "title": "2026-10-23",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.24 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-23.jpg"
+    },
+    {
+      "id": "2026-10-24",
+      "month": 10,
+      "title": "2026-10-24",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.30 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-24.jpg"
+    },
+    {
+      "id": "2026-10-25",
+      "month": 10,
+      "title": "2026-10-25",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.44 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-25.jpg"
+    },
+    {
+      "id": "2026-10-26",
+      "month": 10,
+      "title": "2026-10-26",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.55.58 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-26.jpg"
+    },
+    {
+      "id": "2026-10-27",
+      "month": 10,
+      "title": "2026-10-27",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.56.18 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-27.jpg"
+    },
+    {
+      "id": "2026-10-28",
+      "month": 10,
+      "title": "2026-10-28",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.56.26 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-28.jpg"
+    },
+    {
+      "id": "2026-10-29",
+      "month": 10,
+      "title": "2026-10-29",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.56.42 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-29.jpg"
+    },
+    {
+      "id": "2026-10-30",
+      "month": 10,
+      "title": "2026-10-30",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.56.49 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-30.jpg"
+    },
+    {
+      "id": "2026-10-31",
+      "month": 10,
+      "title": "2026-10-31",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.57.03 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-31.jpg"
+    },
+    {
+      "id": "resumen-10",
+      "month": 10,
+      "title": "Resumen de octubre",
+      "type": "summary",
+      "file": "WhatsApp Image 2026-12-02 at 12.57.10 AM.jpeg",
+      "zip": "Octubre.zip",
+      "path": "assets/sources/2026-10-resumen.jpg"
+    },
+    {
+      "id": "2026-11-01",
+      "month": 11,
+      "title": "2026-11-01",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.58.20 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-01.jpg"
+    },
+    {
+      "id": "2026-11-02",
+      "month": 11,
+      "title": "2026-11-02",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.58.29 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-02.jpg"
+    },
+    {
+      "id": "2026-11-03",
+      "month": 11,
+      "title": "2026-11-03",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.58.48 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-03.jpg"
+    },
+    {
+      "id": "2026-11-04",
+      "month": 11,
+      "title": "2026-11-04",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.58.55 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-04.jpg"
+    },
+    {
+      "id": "2026-11-05",
+      "month": 11,
+      "title": "2026-11-05",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.59.20 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-05.jpg"
+    },
+    {
+      "id": "2026-11-06",
+      "month": 11,
+      "title": "2026-11-06",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 12.59.30 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-06.jpg"
+    },
+    {
+      "id": "2026-11-07",
+      "month": 11,
+      "title": "2026-11-07",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.02.15 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-07.jpg"
+    },
+    {
+      "id": "2026-11-08",
+      "month": 11,
+      "title": "2026-11-08",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.02.23 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-08.jpg"
+    },
+    {
+      "id": "2026-11-09",
+      "month": 11,
+      "title": "2026-11-09",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.02.43 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-09.jpg"
+    },
+    {
+      "id": "2026-11-10",
+      "month": 11,
+      "title": "2026-11-10",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.02.50 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-10.jpg"
+    },
+    {
+      "id": "2026-11-11",
+      "month": 11,
+      "title": "2026-11-11",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.03.07 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-11.jpg"
+    },
+    {
+      "id": "2026-11-12",
+      "month": 11,
+      "title": "2026-11-12",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.03.25 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-12.jpg"
+    },
+    {
+      "id": "2026-11-13",
+      "month": 11,
+      "title": "2026-11-13",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.03.35 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-13.jpg"
+    },
+    {
+      "id": "2026-11-14",
+      "month": 11,
+      "title": "2026-11-14",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.03.45 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-14.jpg"
+    },
+    {
+      "id": "2026-11-15",
+      "month": 11,
+      "title": "2026-11-15",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.03.56 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-15.jpg"
+    },
+    {
+      "id": "2026-11-16",
+      "month": 11,
+      "title": "2026-11-16",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.03 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-16.jpg"
+    },
+    {
+      "id": "2026-11-17",
+      "month": 11,
+      "title": "2026-11-17",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.12 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-17.jpg"
+    },
+    {
+      "id": "2026-11-18",
+      "month": 11,
+      "title": "2026-11-18",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.18 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-18.jpg"
+    },
+    {
+      "id": "2026-11-19",
+      "month": 11,
+      "title": "2026-11-19",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.28 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-19.jpg"
+    },
+    {
+      "id": "2026-11-20",
+      "month": 11,
+      "title": "2026-11-20",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.34 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-20.jpg"
+    },
+    {
+      "id": "2026-11-21",
+      "month": 11,
+      "title": "2026-11-21",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.44 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-21.jpg"
+    },
+    {
+      "id": "2026-11-22",
+      "month": 11,
+      "title": "2026-11-22",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.50 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-22.jpg"
+    },
+    {
+      "id": "2026-11-23",
+      "month": 11,
+      "title": "2026-11-23",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.04.58 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-23.jpg"
+    },
+    {
+      "id": "2026-11-24",
+      "month": 11,
+      "title": "2026-11-24",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.04 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-24.jpg"
+    },
+    {
+      "id": "2026-11-25",
+      "month": 11,
+      "title": "2026-11-25",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.12 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-25.jpg"
+    },
+    {
+      "id": "2026-11-26",
+      "month": 11,
+      "title": "2026-11-26",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.18 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-26.jpg"
+    },
+    {
+      "id": "2026-11-27",
+      "month": 11,
+      "title": "2026-11-27",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.25 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-27.jpg"
+    },
+    {
+      "id": "2026-11-28",
+      "month": 11,
+      "title": "2026-11-28",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.32 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-28.jpg"
+    },
+    {
+      "id": "2026-11-29",
+      "month": 11,
+      "title": "2026-11-29",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.40 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-29.jpg"
+    },
+    {
+      "id": "2026-11-30",
+      "month": 11,
+      "title": "2026-11-30",
+      "type": "daily",
+      "file": "WhatsApp Image 2026-12-02 at 1.05.46 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-30.jpg"
+    },
+    {
+      "id": "resumen-11",
+      "month": 11,
+      "title": "Resumen de noviembre",
+      "type": "summary",
+      "file": "WhatsApp Image 2026-12-02 at 1.07.15 AM.jpeg",
+      "zip": "Noviembre.zip",
+      "path": "assets/sources/2026-11-resumen.jpg"
+    }
+  ]
+}

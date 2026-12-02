@@ -1,0 +1,3071 @@
+{
+  "sep": [
+    [
+      1,
+      [
+        [
+          "Aporte familiar",
+          200
+        ],
+        [
+          "Pasaje camión",
+          22
+        ],
+        [
+          "Mercado Pago",
+          0.01
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          22
+        ]
+      ],
+      [
+        [
+          "Rebanada de pizza",
+          28
+        ],
+        [
+          "Cómic US #2",
+          189
+        ],
+        [
+          "Comida KFC",
+          149
+        ]
+      ],
+      [
+        222.01,
+        22,
+        366,
+        388
+      ]
+    ],
+    [
+      2,
+      [
+        [
+          "Aporte familiar",
+          100
+        ],
+        [
+          "Mercado Pago",
+          0.38
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Bolsa de regalo",
+          23
+        ],
+        [
+          "Propina chofer",
+          8
+        ]
+      ],
+      [
+        100.38,
+        24,
+        31,
+        55
+      ],
+      "El gasto fijo anota $22 + $2."
+    ],
+    [
+      3,
+      [
+        [
+          "Aporte familiar",
+          55
+        ],
+        [
+          "Mercado Pago",
+          0.24
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          28
+        ]
+      ],
+      [
+        55.24,
+        24,
+        28,
+        52
+      ]
+    ],
+    [
+      4,
+      [
+        [
+          "Aporte familiar",
+          5
+        ],
+        [
+          "Mercado Pago",
+          0.25
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Chocolate",
+          35
+        ],
+        [
+          "Comida corrida",
+          90
+        ],
+        [
+          "Gringa al pastor",
+          30
+        ],
+        [
+          "Pasaje Memo",
+          20
+        ]
+      ],
+      [
+        5.25,
+        24,
+        175,
+        199
+      ]
+    ],
+    [
+      5,
+      [
+        [
+          "Aporte familiar",
+          20
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          15
+        ],
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Pasaje metrobús",
+          6
+        ]
+      ],
+      [
+        [
+          "Helados",
+          70
+        ]
+      ],
+      [
+        20,
+        33,
+        70,
+        103
+      ]
+    ],
+    [
+      6,
+      [
+        [
+          "Aporte familiar",
+          11.09
+        ]
+      ],
+      [],
+      [],
+      [
+        11.09,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      7,
+      [
+        [
+          "Aporte familiar",
+          212
+        ],
+        [
+          "Mercado Pago",
+          0.84
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          65
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Pasaje Memo",
+          40
+        ],
+        [
+          "Multímetro",
+          695
+        ]
+      ],
+      [
+        212.84,
+        89,
+        735,
+        824
+      ]
+    ],
+    [
+      8,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.28
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Comida C.T.",
+          200
+        ]
+      ],
+      [
+        12.28,
+        24,
+        200,
+        224
+      ]
+    ],
+    [
+      9,
+      [
+        [
+          "Mercado Pago",
+          0.28
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Boletos Cars 2",
+          104
+        ]
+      ],
+      [
+        0.28,
+        24,
+        104,
+        128
+      ]
+    ],
+    [
+      10,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.27
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          36
+        ]
+      ],
+      [
+        [
+          "Nutrisa",
+          180
+        ],
+        [
+          "Uber",
+          190
+        ],
+        [
+          "Pizza",
+          200
+        ]
+      ],
+      [
+        12.27,
+        36,
+        570,
+        606
+      ]
+    ],
+    [
+      11,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.15
+        ],
+        [
+          "Aporte familiar",
+          100
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Pizza",
+          159
+        ]
+      ],
+      [
+        112.15,
+        24,
+        159,
+        183
+      ]
+    ],
+    [
+      12,
+      [
+        [
+          "Aporte familiar",
+          12
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          5
+        ]
+      ],
+      [],
+      [
+        12,
+        0,
+        0,
+        29
+      ],
+      "El subtotal fijo dice $0; sus dos conceptos suman $29 y coinciden con el total del día."
+    ],
+    [
+      13,
+      [
+        [
+          "Aporte familiar",
+          12
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Pasaje metro",
+          5
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Pizza",
+          159
+        ]
+      ],
+      [
+        12,
+        29,
+        159,
+        188
+      ]
+    ],
+    [
+      14,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Nómina",
+          4791
+        ],
+        [
+          "Mercado Pago",
+          0.34
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          11
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Comida C.T.",
+          155
+        ],
+        [
+          "Materiales 2",
+          217.99
+        ],
+        [
+          "Display",
+          43.5
+        ],
+        [
+          "Materiales 3",
+          78.2
+        ],
+        [
+          "Cyclone IV",
+          781.48
+        ]
+      ],
+      [
+        5103.34,
+        23,
+        1276.17,
+        1299.17
+      ],
+      "El importe corregido de Materiales 2 se lee como $217.99; coincide con el subtotal de $1,276.17."
+    ],
+    [
+      15,
+      [
+        [
+          "Mercado Pago",
+          0.13
+        ]
+      ],
+      [
+        [
+          "YouTube Premium",
+          99
+        ]
+      ],
+      [
+        [
+          "Cena",
+          93
+        ]
+      ],
+      [
+        0.13,
+        99,
+        93,
+        93
+      ],
+      "El total de gastos escrito omite los $99 de YouTube Premium."
+    ],
+    [
+      16,
+      [],
+      [],
+      [],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      17,
+      [
+        [
+          "Aporte familiar",
+          13
+        ],
+        [
+          "Mercado Pago",
+          0.27
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          15
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          40
+        ],
+        [
+          "Burger King",
+          218
+        ],
+        [
+          "Casillero",
+          200
+        ],
+        [
+          "Copias",
+          9
+        ],
+        [
+          "Gel",
+          46
+        ],
+        [
+          "Memo",
+          20
+        ]
+      ],
+      [
+        13.27,
+        39,
+        533,
+        572
+      ]
+    ],
+    [
+      18,
+      [
+        [
+          "Aporte familiar",
+          6
+        ],
+        [
+          "Mercado Pago",
+          0.18
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          5
+        ]
+      ],
+      [
+        [
+          "Pizza",
+          159
+        ],
+        [
+          "Acondicionador",
+          122
+        ]
+      ],
+      [
+        6.18,
+        29,
+        281,
+        310
+      ]
+    ],
+    [
+      19,
+      [
+        [
+          "Aporte familiar",
+          15
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          70
+        ],
+        [
+          "Pasaje metrobús",
+          12
+        ],
+        [
+          "Seguro TDC",
+          17.02
+        ],
+        [
+          "Pasaje camión",
+          29
+        ]
+      ],
+      [
+        [
+          "Bebida energizante",
+          22
+        ],
+        [
+          "Rappi",
+          69
+        ],
+        [
+          "Burger King",
+          338
+        ],
+        [
+          "Chedraui",
+          52
+        ]
+      ],
+      [
+        15,
+        128.02,
+        481,
+        609.02
+      ]
+    ],
+    [
+      20,
+      [],
+      [],
+      [
+        [
+          "Tang Nano 9K",
+          335.45
+        ]
+      ],
+      [
+        0,
+        0,
+        335.45,
+        335.45
+      ]
+    ],
+    [
+      21,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.25
+        ],
+        [
+          "Aporte familiar",
+          300
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          5
+        ],
+        [
+          "Google One",
+          99
+        ]
+      ],
+      [
+        [
+          "Materiales UNIT",
+          277
+        ]
+      ],
+      [
+        312.25,
+        128,
+        277,
+        405
+      ]
+    ],
+    [
+      22,
+      [
+        [
+          "Aporte familiar",
+          15
+        ],
+        [
+          "Mercado Pago",
+          0.13
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [],
+      [
+        15.13,
+        34,
+        0,
+        34
+      ]
+    ],
+    [
+      23,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.17
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Amazon Prime",
+          99
+        ],
+        [
+          "Smart Fit",
+          600
+        ]
+      ],
+      [],
+      [
+        12.17,
+        723,
+        0,
+        723
+      ]
+    ],
+    [
+      24,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.16
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Uber",
+          100.03
+        ]
+      ],
+      [
+        12.16,
+        12,
+        100.03,
+        112.03
+      ]
+    ],
+    [
+      25,
+      [],
+      [
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Burger King",
+          99
+        ],
+        [
+          "Electrolit",
+          35
+        ],
+        [
+          "Pizza",
+          55
+        ],
+        [
+          "DiDi",
+          36.55
+        ]
+      ],
+      [
+        0,
+        12,
+        225.55,
+        237.55
+      ],
+      "El pasaje de metro de $15 está tachado y no se suma."
+    ],
+    [
+      26,
+      [],
+      [],
+      [
+        [
+          "Fresas",
+          91.45
+        ],
+        [
+          "Fortnite",
+          55.2
+        ]
+      ],
+      [
+        0,
+        0,
+        0,
+        146.65
+      ],
+      "El subtotal variable dice $0, pero los conceptos y el total diario suman $146.65."
+    ],
+    [
+      27,
+      [
+        [
+          "Aporte familiar",
+          300
+        ]
+      ],
+      [],
+      [
+        [
+          "Pizza",
+          59
+        ]
+      ],
+      [
+        300,
+        0,
+        59,
+        59
+      ]
+    ],
+    [
+      28,
+      [
+        [
+          "Aporte familiar",
+          12
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          31
+        ],
+        [
+          "Pasaje metro",
+          15
+        ]
+      ],
+      [
+        [
+          "Boletos A. Doom",
+          97
+        ],
+        [
+          "Boletos A. End",
+          226
+        ],
+        [
+          "Uber",
+          15
+        ],
+        [
+          "Mixue",
+          90
+        ],
+        [
+          "Pasaje Memo",
+          21
+        ],
+        [
+          "Pastes",
+          58
+        ]
+      ],
+      [
+        12,
+        46,
+        507,
+        553
+      ]
+    ],
+    [
+      29,
+      [
+        [
+          "Aporte familiar",
+          7
+        ],
+        [
+          "Mercado Pago",
+          0.13
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          5.67
+        ]
+      ],
+      [
+        [
+          "Alejandro",
+          5.67
+        ],
+        [
+          "Impresión título",
+          15
+        ],
+        [
+          "Cuadro título",
+          110
+        ],
+        [
+          "Ajuste anotado de Alejandro",
+          -5.67
+        ]
+      ],
+      [
+        7.13,
+        29.67,
+        125,
+        154.67
+      ],
+      "El subtotal variable muestra $130.67 − $5.67. Se conserva el ajuste explícito."
+    ],
+    [
+      30,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Nómina",
+          4791
+        ],
+        [
+          "Mercado Pago",
+          0.12
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          27
+        ]
+      ],
+      [
+        [
+          "Chocolate b.",
+          40
+        ]
+      ],
+      [
+        4803.12,
+        27,
+        40,
+        67
+      ]
+    ]
+  ],
+  "oct": [
+    [
+      1,
+      [
+        [
+          "Aporte familiar",
+          24
+        ],
+        [
+          "Mercado Pago",
+          0.1
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          5
+        ]
+      ],
+      [
+        [
+          "Desayuno McDonald’s",
+          99
+        ]
+      ],
+      [
+        24.1,
+        29,
+        99,
+        128
+      ]
+    ],
+    [
+      2,
+      [
+        [
+          "Mercado Pago",
+          0.36
+        ]
+      ],
+      [],
+      [
+        [
+          "Crema para peinar",
+          162.96
+        ],
+        [
+          "Creatina",
+          309.92
+        ]
+      ],
+      [
+        0.36,
+        0,
+        472.88,
+        472.88
+      ]
+    ],
+    [
+      3,
+      [
+        [
+          "Aporte familiar",
+          12
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Revistas",
+          207
+        ],
+        [
+          "Pizza",
+          35.21
+        ],
+        [
+          "Uber",
+          42.47
+        ]
+      ],
+      [
+        12,
+        22,
+        284.68,
+        306.68
+      ],
+      "Se suman los $42.47 de Uber añadidos al margen y al total."
+    ],
+    [
+      4,
+      [],
+      [],
+      [
+        [
+          "Uber Pro",
+          70
+        ],
+        [
+          "KFC",
+          109.92
+        ]
+      ],
+      [
+        0,
+        0,
+        179.92,
+        179.92
+      ]
+    ],
+    [
+      5,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Mercado Pago",
+          1.79
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Gomitas",
+          25
+        ]
+      ],
+      [
+        313.79,
+        34,
+        25,
+        59
+      ]
+    ],
+    [
+      6,
+      [
+        [
+          "Aporte familiar",
+          24
+        ],
+        [
+          "Mercado Pago",
+          0.03
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          15
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Comida D.K.",
+          215
+        ]
+      ],
+      [
+        24.03,
+        39,
+        215,
+        254
+      ]
+    ],
+    [
+      7,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.13
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          55
+        ],
+        [
+          "Vive 100",
+          20
+        ]
+      ],
+      [
+        12.13,
+        34,
+        75,
+        109
+      ]
+    ],
+    [
+      8,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.07
+        ]
+      ],
+      [
+        [
+          "Pasaje metrobús",
+          6
+        ],
+        [
+          "Pasaje metro",
+          15
+        ]
+      ],
+      [],
+      [
+        12.07,
+        21,
+        0,
+        21
+      ]
+    ],
+    [
+      9,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.05
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [
+        [
+          "Materiales UNIT",
+          148
+        ],
+        [
+          "Fuente de voltaje",
+          171
+        ],
+        [
+          "Vive 100",
+          22
+        ],
+        [
+          "Chicles",
+          15
+        ]
+      ],
+      [
+        12.05,
+        34,
+        356,
+        390
+      ]
+    ],
+    [
+      10,
+      [],
+      [],
+      [
+        [
+          "Protoboards",
+          194.35
+        ]
+      ],
+      [
+        0,
+        0,
+        194.35,
+        194.35
+      ],
+      "La pizza de $59 está tachada. La fecha aparece corregida; se asigna al sábado 10 por la secuencia."
+    ],
+    [
+      11,
+      [],
+      [],
+      [],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      12,
+      [
+        [
+          "Aporte familiar",
+          20
+        ],
+        [
+          "Aporte familiar",
+          300
+        ],
+        [
+          "Mercado Pago",
+          0.15
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          50
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [],
+      [
+        320.15,
+        74,
+        0,
+        74
+      ]
+    ],
+    [
+      13,
+      [
+        [
+          "Aporte familiar",
+          15
+        ],
+        [
+          "Mercado Pago",
+          0.07
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Rappi Pro",
+          69
+        ],
+        [
+          "Termo",
+          249.1
+        ],
+        [
+          "Regalo Renatha",
+          439
+        ]
+      ],
+      [
+        15.07,
+        24,
+        757.1,
+        781.1
+      ]
+    ],
+    [
+      14,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.13
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Vips",
+          109
+        ],
+        [
+          "DiDi 1",
+          36.8
+        ],
+        [
+          "DiDi 2",
+          289.91
+        ],
+        [
+          "Comida",
+          100
+        ],
+        [
+          "Regalo Renatha 2",
+          768.15
+        ]
+      ],
+      [
+        12.13,
+        12,
+        1303.86,
+        1315.88
+      ],
+      "El total diario escrito es $1,315.88; los conceptos suman $1,315.86."
+    ],
+    [
+      15,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.08
+        ],
+        [
+          "Nómina",
+          4791
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Pencil",
+          2909.01
+        ]
+      ],
+      [
+        4803.08,
+        12,
+        2909.01,
+        2921.01
+      ]
+    ],
+    [
+      16,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.04
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          15
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Pizza",
+          80
+        ],
+        [
+          "Bebidas",
+          85
+        ],
+        [
+          "Memo",
+          20
+        ]
+      ],
+      [
+        12.04,
+        39,
+        185,
+        224
+      ]
+    ],
+    [
+      17,
+      [],
+      [],
+      [
+        [
+          "Sin concepto en el registro",
+          182.39
+        ]
+      ],
+      [
+        0,
+        0,
+        182.39,
+        182.39
+      ],
+      "La imagen solo indica el importe del gasto variable, sin concepto."
+    ],
+    [
+      18,
+      [],
+      [],
+      [
+        [
+          "Uber 1",
+          116.95
+        ],
+        [
+          "Uber 2",
+          154.92
+        ],
+        [
+          "Uber 3",
+          163.43
+        ],
+        [
+          "Sushi",
+          320
+        ]
+      ],
+      [
+        0,
+        0,
+        755.3,
+        755.3
+      ]
+    ],
+    [
+      19,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.7
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Seguro TDC",
+          17.02
+        ]
+      ],
+      [
+        [
+          "Rappi Pro",
+          69
+        ],
+        [
+          "Desayuno",
+          80
+        ]
+      ],
+      [
+        12.7,
+        51.02,
+        149,
+        200.02
+      ],
+      "El total anotado es $149 + $51.02."
+    ],
+    [
+      20,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Gimnasio",
+          600
+        ],
+        [
+          "Mercado Pago",
+          0.17
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Gomitas",
+          10
+        ],
+        [
+          "Cables Dupont",
+          69
+        ]
+      ],
+      [
+        912.17,
+        34,
+        79,
+        113
+      ]
+    ],
+    [
+      21,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.16
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Pasaje metro",
+          26
+        ]
+      ],
+      [
+        [
+          "Cafetería",
+          64
+        ]
+      ],
+      [
+        12.16,
+        38,
+        64,
+        102
+      ]
+    ],
+    [
+      22,
+      [
+        [
+          "Aporte familiar",
+          60
+        ],
+        [
+          "Mercado Pago",
+          0.27
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          15
+        ]
+      ],
+      [
+        [
+          "Agua",
+          20.5
+        ],
+        [
+          "Chocolate",
+          35
+        ],
+        [
+          "Café",
+          20
+        ]
+      ],
+      [
+        60.27,
+        39,
+        75.5,
+        114.5
+      ]
+    ],
+    [
+      23,
+      [
+        [
+          "Aporte familiar",
+          10
+        ],
+        [
+          "Mercado Pago",
+          0.25
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          20
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          80
+        ],
+        [
+          "Salida (H)",
+          360
+        ],
+        [
+          "Oxxo",
+          52
+        ],
+        [
+          "Shine",
+          300
+        ],
+        [
+          "DiDi 1",
+          75.65
+        ],
+        [
+          "DiDi 2",
+          38
+        ]
+      ],
+      [
+        10.27,
+        32,
+        905.65,
+        937.65
+      ],
+      "Mercado Pago dice $0.25 y el total de ingresos $10.27. Se incluyen los $100 añadidos a Shine y a los totales."
+    ],
+    [
+      24,
+      [],
+      [],
+      [
+        [
+          "Soporte tablet",
+          367.16
+        ],
+        [
+          "Bebidas",
+          215.45
+        ]
+      ],
+      [
+        0,
+        0,
+        582.61,
+        582.61
+      ]
+    ],
+    [
+      25,
+      [],
+      [],
+      [
+        [
+          "Pizza",
+          178.5
+        ],
+        [
+          "Gimnasio",
+          600
+        ]
+      ],
+      [
+        0,
+        0,
+        778.5,
+        778.5
+      ],
+      "El gimnasio se conserva como variable, tal como está clasificado en la imagen."
+    ],
+    [
+      26,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.78
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          20
+        ],
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Pasaje metrobús",
+          6
+        ]
+      ],
+      [
+        [
+          "Regalo Xiwei",
+          569.05
+        ]
+      ],
+      [
+        12.78,
+        38,
+        569.05,
+        607.05
+      ],
+      "Se incluyen los $5 adicionales de metro anotados sobre el importe."
+    ],
+    [
+      27,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Mercado Pago",
+          0.08
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [
+        [
+          "Disfraz",
+          351.18
+        ],
+        [
+          "Desayuno",
+          70
+        ]
+      ],
+      [
+        312.08,
+        34,
+        421.18,
+        455.18
+      ]
+    ],
+    [
+      28,
+      [
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.07
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Pizza",
+          59
+        ]
+      ],
+      [
+        12.07,
+        34,
+        59,
+        93
+      ]
+    ],
+    [
+      29,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.03
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Pasaje metrobús",
+          6
+        ]
+      ],
+      [
+        [
+          "Kermescam",
+          35
+        ],
+        [
+          "Memo",
+          10
+        ]
+      ],
+      [
+        12.03,
+        18,
+        45,
+        63
+      ]
+    ],
+    [
+      30,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.02
+        ],
+        [
+          "Nómina",
+          4791
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          30
+        ]
+      ],
+      [
+        [
+          "Bebidas",
+          50
+        ],
+        [
+          "Pizza",
+          159
+        ],
+        [
+          "Agua",
+          30
+        ]
+      ],
+      [
+        4803.02,
+        54,
+        239,
+        293
+      ]
+    ],
+    [
+      31,
+      [],
+      [
+        [
+          "Pasaje metro",
+          5
+        ]
+      ],
+      [
+        [
+          "Uber",
+          42.96
+        ]
+      ],
+      [
+        0,
+        5,
+        42.96,
+        47.96
+      ]
+    ]
+  ],
+  "nov": [
+    [
+      1,
+      [],
+      [],
+      [
+        [
+          "Kraven",
+          150
+        ],
+        [
+          "KFC",
+          25.65
+        ],
+        [
+          "DiDi",
+          98
+        ]
+      ],
+      [
+        0,
+        0,
+        273.65,
+        273.65
+      ]
+    ],
+    [
+      2,
+      [],
+      [],
+      [],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      3,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Mercado Pago",
+          0.07
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [],
+      [
+        312.07,
+        34,
+        0,
+        34
+      ]
+    ],
+    [
+      4,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.54
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          35
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "KFC",
+          147
+        ],
+        [
+          "DiDi",
+          92
+        ],
+        [
+          "Alejandro",
+          10.67
+        ],
+        [
+          "Jugo de naranja",
+          25
+        ]
+      ],
+      [
+        13.54,
+        47,
+        274.67,
+        321.67
+      ]
+    ],
+    [
+      5,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.54
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          80
+        ]
+      ],
+      [
+        13.54,
+        24,
+        80,
+        104
+      ],
+      "Confirmado por el usuario: pasaje de camión $24.00."
+    ],
+    [
+      6,
+      [
+        [
+          "Mercado Pago",
+          1.1
+        ]
+      ],
+      [],
+      [],
+      [
+        1.1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      7,
+      [],
+      [],
+      [
+        [
+          "Croquetas",
+          1897.56
+        ],
+        [
+          "Regalo Sofía",
+          790.48
+        ],
+        [
+          "Regalo Gustavo",
+          959
+        ],
+        [
+          "Báscula",
+          161.06
+        ]
+      ],
+      [
+        0,
+        0,
+        3807.04,
+        3807.04
+      ],
+      "Confirmado por el usuario: regalo Gustavo $959.00 y báscula $161.06. Los conceptos suman $3,808.10; el total escrito es $3,807.04 (diferencia de $1.06)."
+    ],
+    [
+      8,
+      [
+        [
+          "Aporte familiar",
+          100
+        ]
+      ],
+      [],
+      [],
+      [
+        100,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      9,
+      [
+        [
+          "Mercado Pago",
+          4.49
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Café",
+          20
+        ],
+        [
+          "Desayuno",
+          80
+        ]
+      ],
+      [
+        4.49,
+        22,
+        100,
+        122
+      ]
+    ],
+    [
+      10,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.85
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          99
+        ]
+      ],
+      [
+        13.85,
+        34,
+        99,
+        133
+      ]
+    ],
+    [
+      11,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.83
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Seguro",
+          0.95
+        ]
+      ],
+      [
+        [
+          "Ensalada",
+          60
+        ]
+      ],
+      [
+        13.83,
+        34.95,
+        60,
+        94.95
+      ]
+    ],
+    [
+      12,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.59
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          60
+        ],
+        [
+          "Bebidas",
+          200
+        ],
+        [
+          "Pizza",
+          60
+        ]
+      ],
+      [
+        13.59,
+        24,
+        320,
+        344
+      ]
+    ],
+    [
+      13,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          1.61
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Ensalada",
+          60
+        ]
+      ],
+      [
+        13.61,
+        34,
+        60,
+        94
+      ],
+      "Confirmado por el usuario: Mercado Pago $1.61."
+    ],
+    [
+      14,
+      [
+        [
+          "Nómina",
+          4791
+        ]
+      ],
+      [],
+      [
+        [
+          "Pizza",
+          159
+        ]
+      ],
+      [
+        4791,
+        0,
+        159,
+        159
+      ]
+    ],
+    [
+      15,
+      [],
+      [],
+      [],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      16,
+      [],
+      [],
+      [
+        [
+          "Control Xbox",
+          942.48
+        ]
+      ],
+      [
+        0,
+        0,
+        942.48,
+        942.48
+      ]
+    ],
+    [
+      17,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Mercado Pago",
+          1.84
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          80
+        ]
+      ],
+      [
+        313.84,
+        34,
+        80,
+        114
+      ]
+    ],
+    [
+      18,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.58
+        ]
+      ],
+      [
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [
+        [
+          "Jugo de naranja",
+          25
+        ]
+      ],
+      [
+        12.58,
+        34,
+        25,
+        59
+      ]
+    ],
+    [
+      19,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.54
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Recarga AT&T",
+          200
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          60
+        ]
+      ],
+      [
+        12.54,
+        234,
+        60,
+        294
+      ]
+    ],
+    [
+      20,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.52
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ],
+        [
+          "Seguro TDC",
+          17.02
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          65
+        ],
+        [
+          "Amazon Prime",
+          129
+        ]
+      ],
+      [
+        12.52,
+        51.02,
+        194,
+        245.02
+      ],
+      "La flecha entre los ingresos intercambia $12 y $0.52. Amazon Prime se conserva como variable."
+    ],
+    [
+      21,
+      [],
+      [
+        [
+          "Pasaje metro",
+          5
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Uber",
+          79.95
+        ],
+        [
+          "Pay",
+          283.15
+        ],
+        [
+          "Kraven",
+          287.8
+        ]
+      ],
+      [
+        0,
+        17,
+        650.9,
+        667.9
+      ]
+    ],
+    [
+      22,
+      [],
+      [],
+      [
+        [
+          "DiDi",
+          86.28
+        ],
+        [
+          "Pizza",
+          448
+        ]
+      ],
+      [
+        0,
+        0,
+        534.28,
+        534.28
+      ]
+    ],
+    [
+      23,
+      [
+        [
+          "Aporte familiar",
+          312
+        ],
+        [
+          "Mercado Pago",
+          1.46
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          40
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "Jugo",
+          25
+        ]
+      ],
+      [
+        313.46,
+        52,
+        25,
+        77
+      ]
+    ],
+    [
+      24,
+      [
+        [
+          "Aporte familiar",
+          483.87
+        ],
+        [
+          "Mercado Pago",
+          0.26
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "DiDi",
+          38
+        ]
+      ],
+      [
+        484.13,
+        22,
+        38,
+        60
+      ]
+    ],
+    [
+      25,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.82
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          12
+        ],
+        [
+          "Smart Fit",
+          600
+        ]
+      ],
+      [
+        [
+          "DiDi",
+          42
+        ],
+        [
+          "Desayuno",
+          80
+        ],
+        [
+          "KFC",
+          273
+        ]
+      ],
+      [
+        12.82,
+        622,
+        395,
+        1017
+      ]
+    ],
+    [
+      26,
+      [
+        [
+          "Aporte familiar",
+          12
+        ],
+        [
+          "Mercado Pago",
+          0.38
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ],
+        [
+          "Pasaje camión",
+          24
+        ]
+      ],
+      [
+        [
+          "Desayuno",
+          60
+        ],
+        [
+          "Jugo de naranja",
+          25
+        ]
+      ],
+      [
+        12.38,
+        34,
+        85,
+        119
+      ]
+    ],
+    [
+      27,
+      [
+        [
+          "Mercado Pago",
+          0.2
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          10
+        ]
+      ],
+      [
+        [
+          "DiDi 1",
+          38
+        ],
+        [
+          "DiDi 2",
+          36
+        ],
+        [
+          "Desayuno",
+          53
+        ],
+        [
+          "Pizza",
+          308
+        ],
+        [
+          "Cena",
+          150
+        ],
+        [
+          "Uber One",
+          70
+        ],
+        [
+          "Tacos",
+          221.06
+        ]
+      ],
+      [
+        0.2,
+        10,
+        876.06,
+        886.06
+      ],
+      "El total final está rotulado como ingresos, pero corresponde a gastos."
+    ],
+    [
+      28,
+      [],
+      [],
+      [
+        [
+          "DiDi",
+          349.08
+        ],
+        [
+          "Fresas",
+          19
+        ]
+      ],
+      [
+        0,
+        0,
+        368.08,
+        368.08
+      ]
+    ],
+    [
+      29,
+      [],
+      [
+        [
+          "Disney+",
+          59
+        ]
+      ],
+      [],
+      [
+        0,
+        59,
+        0,
+        59
+      ]
+    ],
+    [
+      30,
+      [
+        [
+          "Aporte familiar",
+          912
+        ],
+        [
+          "Nómina",
+          4791
+        ],
+        [
+          "Mercado Pago",
+          0.58
+        ]
+      ],
+      [
+        [
+          "Pasaje metro",
+          50
+        ],
+        [
+          "Pasaje camión",
+          12
+        ]
+      ],
+      [
+        [
+          "DiDi",
+          38.25
+        ],
+        [
+          "Plumas Amazon",
+          159.66
+        ],
+        [
+          "Plumas Walmart",
+          155
+        ]
+      ],
+      [
+        5703.58,
+        62,
+        352.91,
+        414.91
+      ]
+    ]
+  ]
+}
