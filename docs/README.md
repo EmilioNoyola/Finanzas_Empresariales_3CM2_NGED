@@ -6,7 +6,7 @@ Dashboard de los registros personales de Emilio Damián Noyola Gómez para Finan
 
 ## Contenido
 
-- Vista general con selección de periodo, evolución acumulada y movimientos diarios.
+- Vista general con siete gráficas interactivas: evolución acumulada/diaria, comparación mensual, categorías con barras apiladas, fuentes de ingreso en anillo, cascada del ingreso al resultado, promedio/total por día de la semana y calendario de intensidad. Los filtros actualizan la selección y cada gráfica permite consultar sus movimientos o registros originales.
 - Explorador de 434 movimientos con búsqueda, filtros, ordenamiento, paginación y exportación CSV.
 - Análisis de categorías, fuentes de ingreso, promedios e intensidad diaria.
 - Conciliación de los tres resúmenes contra los conceptos diarios.
@@ -37,6 +37,7 @@ Desde la raíz del repositorio:
 python -m http.server 8765 --directory docs
 node --check docs/app.js
 node verify-dashboard.mjs
+node verify-charts.mjs
 ```
 
 GitHub Pages debe publicar desde la rama `main`, carpeta `/docs`. Todos los enlaces a datos, fotografías y fuentes son relativos para funcionar en la URL del proyecto.
