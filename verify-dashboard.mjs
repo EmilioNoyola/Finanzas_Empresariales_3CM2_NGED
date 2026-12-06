@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict';
-import {readFileSync,existsSync} from 'node:fs';
-import {fileURLToPath} from 'node:url';
+import {readFileSync} from 'node:fs';
 const base = new URL('./docs/', import.meta.url);
 const data = JSON.parse(readFileSync(new URL('data/ledger.json',base),'utf8'));
 const sum = (rows,key) => rows.reduce((a,b)=>a+b[key],0);
@@ -17,7 +16,8 @@ for(let i=0;i<91;i++){
  assert.equal(day.expense,day.fixed+day.variable);
  for(const row of rows)assert.ok(Number.isSafeInteger(row.amount),'Amounts are integer cents');
 }
-for(const s of data.sources)assert.ok(existsSync(fileURLToPath(new URL(s.path,base))),s.path);
+for(const s of data.sources){assert.ok(s.file&&s.zip,'Original document metadata retained');assert.ok(!s.path,'No published photo links');}
+for(const s of [...data.days,...data.months,...data.transactions])assert.ok(!s.source,'No published photo references');
 const expected={9:[1139967,171169,707685,878854,261113],10:[1173253,75102,1200494,1275596,-102343],11:[1216867,148497,986007,1134504,82363]};
 for(const [month,values] of Object.entries(expected)){
  const rows=data.days.filter(d=>d.month===Number(month));
