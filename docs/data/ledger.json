@@ -18,7 +18,8 @@
         "expense": 38800
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-02",
@@ -34,7 +35,8 @@
         "expense": 5500
       },
       "note": "El gasto fijo anota $22 + $2.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-03",
@@ -50,7 +52,8 @@
         "expense": 5200
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-04",
@@ -66,7 +69,8 @@
         "expense": 19900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-05",
@@ -82,7 +86,8 @@
         "expense": 10300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-06",
@@ -98,7 +103,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-07",
@@ -114,7 +120,8 @@
         "expense": 82400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-08",
@@ -130,7 +137,8 @@
         "expense": 22400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-09",
@@ -146,7 +154,8 @@
         "expense": 12800
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-10",
@@ -162,7 +171,8 @@
         "expense": 60600
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-11",
@@ -178,23 +188,25 @@
         "expense": 18300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-12",
       "month": 9,
       "income": 1200,
-      "fixed": 2900,
+      "fixed": 0,
       "variable": 0,
-      "expense": 2900,
+      "expense": 0,
       "reported": {
         "income": 1200,
         "fixed": 0,
         "variable": 0,
         "expense": 2900
       },
-      "note": "El subtotal fijo dice $0; sus dos conceptos suman $29 y coinciden con el total del día.",
-      "uncertain": false
+      "note": "Se retiraron los pasajes de camión ($24.00) y metro ($5.00), por solicitud del titular, para usar el subtotal del resumen original.",
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-13",
@@ -210,7 +222,8 @@
         "expense": 18800
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-14",
@@ -226,7 +239,8 @@
         "expense": 129917
       },
       "note": "El importe corregido de Materiales 2 se lee como $217.99; coincide con el subtotal de $1,276.17.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-15",
@@ -242,7 +256,8 @@
         "expense": 9300
       },
       "note": "El total de gastos escrito omite los $99 de YouTube Premium.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-16",
@@ -258,7 +273,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-17",
@@ -274,7 +290,8 @@
         "expense": 57200
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-18",
@@ -290,7 +307,8 @@
         "expense": 31000
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-19",
@@ -306,7 +324,8 @@
         "expense": 60902
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-20",
@@ -322,7 +341,8 @@
         "expense": 33545
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-21",
@@ -338,7 +358,8 @@
         "expense": 40500
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-22",
@@ -354,7 +375,8 @@
         "expense": 3400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-23",
@@ -370,7 +392,8 @@
         "expense": 72300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-24",
@@ -386,7 +409,8 @@
         "expense": 11203
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-25",
@@ -402,23 +426,25 @@
         "expense": 23755
       },
       "note": "El pasaje de metro de $15 está tachado y no se suma.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-26",
       "month": 9,
       "income": 0,
       "fixed": 0,
-      "variable": 14665,
-      "expense": 14665,
+      "variable": 0,
+      "expense": 0,
       "reported": {
         "income": 0,
         "fixed": 0,
         "variable": 0,
         "expense": 14665
       },
-      "note": "El subtotal variable dice $0, pero los conceptos y el total diario suman $146.65.",
-      "uncertain": false
+      "note": "Se retiraron fresas ($91.45) y Fortnite ($55.20), por solicitud del titular, para usar el subtotal del resumen original.",
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-27",
@@ -434,7 +460,8 @@
         "expense": 5900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-28",
@@ -450,7 +477,8 @@
         "expense": 55300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-29",
@@ -466,7 +494,8 @@
         "expense": 15467
       },
       "note": "El subtotal variable muestra $130.67 − $5.67. Se conserva el ajuste explícito.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-09-30",
@@ -482,7 +511,8 @@
         "expense": 6700
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": -13648
     },
     {
       "date": "2026-10-01",
@@ -498,7 +528,8 @@
         "expense": 12800
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-02",
@@ -514,7 +545,8 @@
         "expense": 47288
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-03",
@@ -530,7 +562,8 @@
         "expense": 30668
       },
       "note": "Se suman los $42.47 de Uber añadidos al margen y al total.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-04",
@@ -546,7 +579,8 @@
         "expense": 17992
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-05",
@@ -562,7 +596,8 @@
         "expense": 5900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-06",
@@ -578,7 +613,8 @@
         "expense": 25400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-07",
@@ -594,7 +630,8 @@
         "expense": 10900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-08",
@@ -610,7 +647,8 @@
         "expense": 2100
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-09",
@@ -626,7 +664,8 @@
         "expense": 39000
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-10",
@@ -642,7 +681,8 @@
         "expense": 19435
       },
       "note": "La pizza de $59 está tachada. La fecha aparece corregida; se asigna al sábado 10 por la secuencia.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-11",
@@ -658,7 +698,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-12",
@@ -674,7 +715,8 @@
         "expense": 7400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-13",
@@ -690,7 +732,8 @@
         "expense": 78110
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-14",
@@ -706,7 +749,8 @@
         "expense": 131588
       },
       "note": "El total diario escrito es $1,315.88; los conceptos suman $1,315.86.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-15",
@@ -722,7 +766,8 @@
         "expense": 292101
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-16",
@@ -738,7 +783,8 @@
         "expense": 22400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-17",
@@ -754,7 +800,8 @@
         "expense": 18239
       },
       "note": "La imagen solo indica el importe del gasto variable, sin concepto.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-18",
@@ -770,7 +817,8 @@
         "expense": 75530
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-19",
@@ -786,7 +834,8 @@
         "expense": 20002
       },
       "note": "El total anotado es $149 + $51.02.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-20",
@@ -802,7 +851,8 @@
         "expense": 11300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-21",
@@ -818,7 +868,8 @@
         "expense": 10200
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-22",
@@ -834,12 +885,13 @@
         "expense": 11450
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-23",
       "month": 10,
-      "income": 1025,
+      "income": 1027,
       "fixed": 3200,
       "variable": 90565,
       "expense": 93765,
@@ -849,8 +901,9 @@
         "variable": 90565,
         "expense": 93765
       },
-      "note": "Mercado Pago dice $0.25 y el total de ingresos $10.27. Se incluyen los $100 añadidos a Shine y a los totales.",
-      "uncertain": false
+      "note": "Se añadió un ajuste de ingreso de $0.02 para utilizar el total original de $10.27. El concepto de Mercado Pago conserva $0.25.",
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-24",
@@ -866,7 +919,8 @@
         "expense": 58261
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-25",
@@ -882,7 +936,8 @@
         "expense": 77850
       },
       "note": "El gimnasio se conserva como variable, tal como está clasificado en la imagen.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-26",
@@ -898,7 +953,8 @@
         "expense": 60705
       },
       "note": "Se incluyen los $5 adicionales de metro anotados sobre el importe.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-27",
@@ -914,7 +970,8 @@
         "expense": 45518
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-28",
@@ -930,7 +987,8 @@
         "expense": 9300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-29",
@@ -946,7 +1004,8 @@
         "expense": 6300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-30",
@@ -962,7 +1021,8 @@
         "expense": 29300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-10-31",
@@ -978,7 +1038,8 @@
         "expense": 4796
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-01",
@@ -994,7 +1055,8 @@
         "expense": 27365
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-02",
@@ -1010,7 +1072,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-03",
@@ -1026,7 +1089,8 @@
         "expense": 3400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-04",
@@ -1042,7 +1106,8 @@
         "expense": 32167
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-05",
@@ -1058,7 +1123,8 @@
         "expense": 10400
       },
       "note": "Confirmado por el usuario: pasaje de camión $24.00.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-06",
@@ -1074,7 +1140,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-07",
@@ -1090,7 +1157,8 @@
         "expense": 380704
       },
       "note": "Importes confirmados por el titular mediante su cálculo adjunto: croquetas $1,897.50, regalo Sofía $790.48, regalo Gustavo $959.00 y báscula $160.06. Suman $3,807.04 y coinciden con el subtotal variable y el total diario escritos.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-08",
@@ -1106,7 +1174,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-09",
@@ -1122,7 +1191,8 @@
         "expense": 12200
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-10",
@@ -1138,7 +1208,8 @@
         "expense": 13300
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-11",
@@ -1154,7 +1225,8 @@
         "expense": 9495
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-12",
@@ -1170,7 +1242,8 @@
         "expense": 34400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-13",
@@ -1186,7 +1259,8 @@
         "expense": 9400
       },
       "note": "Confirmado por el usuario: Mercado Pago $1.61.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-14",
@@ -1202,7 +1276,8 @@
         "expense": 15900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-15",
@@ -1218,7 +1293,8 @@
         "expense": 0
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-16",
@@ -1234,7 +1310,8 @@
         "expense": 94248
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-17",
@@ -1250,7 +1327,8 @@
         "expense": 11400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-18",
@@ -1266,7 +1344,8 @@
         "expense": 5900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-19",
@@ -1282,7 +1361,8 @@
         "expense": 29400
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-20",
@@ -1298,7 +1378,8 @@
         "expense": 24502
       },
       "note": "La flecha entre los ingresos intercambia $12 y $0.52. Amazon Prime se conserva como variable.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-21",
@@ -1314,7 +1395,8 @@
         "expense": 66790
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-22",
@@ -1330,7 +1412,8 @@
         "expense": 53428
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-23",
@@ -1346,7 +1429,8 @@
         "expense": 7700
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-24",
@@ -1362,7 +1446,8 @@
         "expense": 6000
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-25",
@@ -1378,7 +1463,8 @@
         "expense": 101700
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-26",
@@ -1394,7 +1480,8 @@
         "expense": 11900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-27",
@@ -1410,7 +1497,8 @@
         "expense": 88606
       },
       "note": "El total final está rotulado como ingresos, pero corresponde a gastos.",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-28",
@@ -1426,7 +1514,8 @@
         "expense": 36808
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-29",
@@ -1442,7 +1531,8 @@
         "expense": 5900
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     },
     {
       "date": "2026-11-30",
@@ -1458,7 +1548,8 @@
         "expense": 41491
       },
       "note": "",
-      "uncertain": false
+      "uncertain": false,
+      "closingAdjustment": 0
     }
   ],
   "transactions": [
@@ -2000,26 +2091,6 @@
       "description": "Aporte familiar",
       "amount": 1200,
       "category": "Aportaciones y otros",
-      "uncertain": false
-    },
-    {
-      "id": "T055",
-      "date": "2026-09-12",
-      "month": 9,
-      "kind": "fixed",
-      "description": "Pasaje camión",
-      "amount": 2400,
-      "category": "Transporte",
-      "uncertain": false
-    },
-    {
-      "id": "T056",
-      "date": "2026-09-12",
-      "month": 9,
-      "kind": "fixed",
-      "description": "Pasaje metro",
-      "amount": 500,
-      "category": "Transporte",
       "uncertain": false
     },
     {
@@ -2710,26 +2781,6 @@
       "description": "DiDi",
       "amount": 3655,
       "category": "Transporte",
-      "uncertain": false
-    },
-    {
-      "id": "T126",
-      "date": "2026-09-26",
-      "month": 9,
-      "kind": "variable",
-      "description": "Fresas",
-      "amount": 9145,
-      "category": "Alimentos y bebidas",
-      "uncertain": false
-    },
-    {
-      "id": "T127",
-      "date": "2026-09-26",
-      "month": 9,
-      "kind": "variable",
-      "description": "Fortnite",
-      "amount": 5520,
-      "category": "Ocio",
       "uncertain": false
     },
     {
@@ -4140,6 +4191,16 @@
       "description": "DiDi 2",
       "amount": 3800,
       "category": "Transporte",
+      "uncertain": false
+    },
+    {
+      "id": "T435",
+      "date": "2026-10-23",
+      "month": 10,
+      "kind": "income",
+      "description": "Ajuste al total de ingresos",
+      "amount": 2,
+      "category": "Aportaciones y otros",
       "uncertain": false
     },
     {

@@ -11,11 +11,12 @@ export function createAnalysis(ctx) {
     return `<section class="analysis-diagnosis ${positive?'':'deficit'}" aria-labelledby="diagnosis-title">
       <div class="diagnosis-copy"><span class="eyebrow">Mi diagnóstico · ${positive?'superávit':'déficit'}</span>
         <h2 id="diagnosis-title">${positive?'Cierro con un excedente.':'Mis gastos superaron mis ingresos.'}</h2>
-        <p>${positive?`En ${period} registré ${money(t.income)} de ingresos y ${money(t.expense)} de gastos. La diferencia a favor fue de <strong>${money(t.balance)}</strong>.`:`En ${period} gasté ${money(-t.balance)} más de lo que recibí. El gasto representó el ${percent(m.expenseRate)} de mis ingresos.`}
+        <p>${positive?`En ${period} registré ${money(t.income)} de ingresos y ${money(t.expense)} de gastos. El resultado de cierre fue de <strong>${money(t.balance)}</strong>.`:`En ${period} gasté ${money(-t.balance)} más de lo que recibí. El gasto representó el ${percent(m.expenseRate)} de mis ingresos.`}
+        ${t.closingAdjustment?`Incluye un ajuste de cierre de ${money(t.closingAdjustment,true)} para conservar el resultado del resumen original.`:''}
         ${state.month==='all'?'El resultado positivo de septiembre y noviembre compensó el déficit de octubre.':''}</p>
         <button class="diagnosis-link" ${scope({title:'Movimientos de mi resultado'})}>Explorar los movimientos</button>
       </div>
-      <div class="diagnosis-metrics"><div><span>Margen del periodo</span><strong class="num">${percent(m.margin)}</strong><small>Resultado ÷ ingresos</small></div>
+      <div class="diagnosis-metrics"><div><span>Margen del periodo</span><strong class="num">${percent(m.margin)}</strong><small>Resultado de cierre ÷ ingresos</small></div>
         <div><span>Gasto promedio diario</span><strong class="num">${money(Math.round(t.expense/m.days.length))}</strong><small>${m.days.length} días, incluidos los días sin gasto</small></div></div>
     </section>`;
   }
@@ -79,7 +80,7 @@ export function createAnalysis(ctx) {
       <p>Los gastos variables registrados representan el ${percent(m.totals.variable/m.totals.expense*100)} del gasto de la selección. La concentración en categorías y fechas permite identificar qué compras explican los picos; el resultado del periodo no prueba que ese importe se haya ahorrado ni indica el saldo de una cuenta.</p></div>
       <details><summary>Criterios y datos pendientes</summary><p>Ingreso fijo observado: nómina con monto y frecuencia constantes en los tres meses. Ingreso variable observado: las demás entradas, cuyos importes cambian. Esta distinción describe los registros; no supone que los ingresos futuros estén garantizados.</p>
       <p>La clasificación de gastos fijos y variables conserva lo escrito en mi libreta. Las categorías temáticas son agrupaciones provisionales a partir de los conceptos. Hay ${m.pending.length} movimientos en «Sin clasificar» o «Compras sin detalle», por ${money(m.pendingAmount)}, además de descripciones por precisar.</p>
-      <p>Los cálculos usan los conceptos diarios y las correcciones confirmadas. El ajuste de septiembre de ${money(-567)} se conserva en su categoría. Los promedios usan todos los días naturales; no se infieren deudas, patrimonio ni un saldo inicial.</p><button class="text-button" data-go="reconciliation">Ver la conciliación de mis registros</button></details>
+      <p>Los cálculos incluyen los cambios solicitados para utilizar los resúmenes originales. El resultado incorpora el ajuste de cierre de septiembre, separado de los gastos. El ajuste de gasto de ${money(-567)} del 29 de septiembre se conserva en su categoría. Los promedios usan todos los días naturales; no se infieren deudas, patrimonio ni un saldo inicial.</p><button class="text-button" data-go="archive">Ver mis registros</button></details>
     </section>`;
   }
 
