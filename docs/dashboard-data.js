@@ -2,7 +2,8 @@ export const sum = (rows, key) => rows.reduce((total, row) => total + row[key], 
 
 export function summarize(days) {
   const result = Object.fromEntries(['income', 'fixed', 'variable', 'expense'].map(key => [key, sum(days, key)]));
-  return {...result, balance: result.income - result.expense};
+  const closingAdjustment = days.reduce((total, day) => total + (day.closingAdjustment || 0), 0);
+  return {...result, closingAdjustment, balance: result.income - result.expense + closingAdjustment};
 }
 
 export function dashboardModel(ledger, month = 'all') {
@@ -52,12 +53,18 @@ export function scopeTransactions(model, scope) {
 }
 
 export function waterfallSteps(totals) {
+  const beforeClosing = totals.income - totals.expense;
   return [
     {name:'Ingresos', value:totals.income, from:0, to:totals.income, kind:'income'},
     {name:'Gastos fijos', value:-totals.fixed, from:totals.income, to:totals.income-totals.fixed, kind:'fixed'},
-    {name:'Variables', value:-totals.variable, from:totals.income-totals.fixed, to:totals.balance, kind:'variable'},
+    {name:'Variables', value:-totals.variable, from:totals.income-totals.fixed, to:beforeClosing, kind:'variable'},
+    ...(totals.closingAdjustment ? [{name:'Ajuste de cierre', value:totals.closingAdjustment, from:beforeClosing, to:totals.balance, kind:'closing'}] : []),
     {name:'Resultado', value:totals.balance, from:0, to:totals.balance, kind:null},
   ];
+}
+
+export function scopeClosingAdjustment(model, scope) {
+  return !scope.kind && !scope.categories && scope.weekday === undefined ? model.totals.closingAdjustment : 0;
 }
 
 export function axisScale(maximum, minimum = 0) {
